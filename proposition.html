@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Proposition — Aster</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/aster.css">
+<style>
+body{background:var(--ivory)}
+.pp-bar{position:sticky;top:0;z-index:20;background:rgba(244,240,231,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.pp-bar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.pp-bar .logo{font-size:17px}
+.pp-bar-r{display:flex;gap:10px;align-items:center}
+.pp-for{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+@media(max-width:640px){.pp-for{display:none}}
+/* couverture */
+.pp-cover{background:#0E0D0B;color:var(--ivory);position:relative;overflow:hidden}
+.pp-cover::before{content:"";position:absolute;right:-12vw;top:-18vw;width:62vw;aspect-ratio:1;background:radial-gradient(circle,rgba(231,220,198,.10),rgba(231,220,198,0) 62%);pointer-events:none}
+.pp-star{position:absolute;right:clamp(20px,6vw,96px);top:clamp(40px,7vw,96px);width:clamp(90px,14vw,190px);color:rgba(231,220,198,.14)}
+.pp-cover-in{position:relative;padding-block:clamp(72px,11vw,150px) clamp(48px,6vw,72px);display:grid;gap:28px}
+.pp-eb{display:flex;align-items:center;gap:10px;font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#CFC8BA}
+.pp-eb i{width:8px;height:8px;border-radius:50%;background:oklch(.62 .2 25)}
+.pp-h{font:400 clamp(3.2rem,9vw,8.6rem)/.9 var(--serif);letter-spacing:-.04em;max-width:12ch}
+.pp-h em{font-style:italic;color:#E7DCC6}
+.pp-msg{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.55;color:#D9D2C4;max-width:38em}
+.pp-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0 0;border-top:1px solid rgba(244,240,231,.22)}
+@media(min-width:820px){.pp-kpi{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pp-kpi div{padding:22px 16px 0 0}
+@media(min-width:820px){.pp-kpi div+div{padding-left:20px;border-left:1px solid rgba(244,240,231,.14)}}
+.pp-kpi dt{font:400 clamp(2rem,3.6vw,3.2rem)/1 var(--serif);letter-spacing:-.02em}
+.pp-kpi dd{margin:8px 0 0;font:500 10.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#BDB6A8}
+.pp-cover-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(244,240,231,.14);margin-top:clamp(40px,5vw,64px);padding-top:18px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#A9A293}
+/* sections */
+.pp-sec{padding:clamp(72px,9vw,128px) 0}
+.pp-sh{display:grid;gap:18px 40px;margin-bottom:clamp(36px,5vw,64px)}
+@media(min-width:960px){.pp-sh{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}.pp-sh>.eyebrow{padding-top:1.1em;align-self:start}}
+.pp-sh .body-l{margin-top:18px}
+/* pourquoi */
+.pp-why{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+@media(min-width:900px){.pp-why{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pp-why li{display:grid;gap:10px;align-content:start;padding:24px 20px 28px 0;border-bottom:1px solid var(--rule)}
+@media(min-width:900px){.pp-why li{border-bottom:0}.pp-why li+li{padding-left:20px;border-left:1px solid var(--rule)}}
+.pp-why b{font:italic 400 clamp(2.4rem,3.6vw,3.2rem)/.85 var(--serif);letter-spacing:-.03em}
+.pp-why h3{font:400 1.45rem/1.15 var(--serif)}
+.pp-why p{font-size:15px;line-height:1.5;color:var(--ink-2)}
+.pp-proof{display:grid;gap:16px;margin-top:clamp(28px,4vw,44px)}
+@media(min-width:900px){.pp-proof{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.pp-6ix{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px;padding:26px 28px;border-radius:18px;background:#0B0A09;color:var(--ivory)}
+.pp-6ix img{width:170px;height:auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))}
+.pp-6ix p{flex:1;min-width:220px;font-size:15px;line-height:1.5;color:#D9D2C4}
+.pp-6ix strong{display:block;font:400 1.5rem/1.15 var(--serif);color:var(--ivory);margin-bottom:6px}
+.pp-net{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;border:1px solid var(--rule);background:var(--paper);overflow:hidden}
+.pp-net div{padding:24px;display:grid;gap:6px;align-content:center}
+.pp-net div+div{border-left:1px solid var(--rule)}
+.pp-net b{font:400 clamp(2.4rem,4vw,3.4rem)/.9 var(--serif);letter-spacing:-.03em}
+.pp-net span{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+/* sélection */
+.pp-sel{background:var(--paper)}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.pp-grid .rc:hover{background:var(--ivory);color:var(--ink);transform:translateY(-3px);box-shadow:0 18px 40px rgba(22,20,15,.10)}
+.pp-grid .rc:hover .rc-ig{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.pp-id{display:flex;align-items:center;gap:14px}
+.pp-av{flex:none;width:64px;height:64px;border-radius:50%;overflow:hidden;background:var(--paper);display:grid;place-items:center;font:400 1.5rem var(--serif);color:var(--ink-2);box-shadow:0 0 0 1px var(--rule),0 0 0 4px var(--ivory),0 0 0 5px var(--rule)}
+.pp-id .rc-id{min-width:0}.pp-id .rc-nm{overflow-wrap:anywhere}.pp-id .rc-nm.is-h{font-size:clamp(1.15rem,1.5vw,1.35rem)}
+.pp-av img{width:100%;height:100%;object-fit:cover}
+.pp-aud summary{cursor:pointer;font:500 13px var(--sans);padding:0 8px;white-space:nowrap;min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid currentColor;border-radius:99px;list-style:none}
+.pp-aud summary::-webkit-details-marker{display:none}
+.pp-aud[open] summary{margin-bottom:14px}
+.pp-a{display:grid;gap:12px;border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
+.pp-a h4{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.pp-g{display:flex;height:26px;font-size:12px;font-weight:500;border-radius:4px;overflow:hidden}
+.pp-g span{display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden}
+.pp-g span:first-child{background:var(--ink);color:var(--ivory)}
+.pp-g span:last-child{background:var(--paper)}
+.pp-r{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:13px}
+.pp-r .b{height:5px;background:var(--paper)}.pp-r .b i{display:block;height:100%;background:var(--ink)}
+.pp-r .v{font:12px var(--mono);text-align:right}
+.pp-rates{font-size:12.5px;color:var(--ink-2);border-top:1px dashed var(--rule);padding-top:10px}
+/* étapes */
+.pp-steps{display:grid;margin:0;padding:0;list-style:none;border-top:1px solid rgba(244,240,231,.4)}
+@media(min-width:900px){.pp-steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pp-steps li{display:grid;gap:12px;align-content:start;padding:24px 20px 28px 0;border-bottom:1px solid rgba(244,240,231,.18)}
+@media(min-width:900px){.pp-steps li{border-bottom:0}.pp-steps li+li{border-left:1px solid rgba(244,240,231,.18);padding-left:20px}}
+.pp-steps b{font:400 clamp(2.6rem,4.4vw,4rem)/.85 var(--serif);letter-spacing:-.03em}
+.pp-steps h3{font:400 1.45rem/1.15 var(--serif)}
+.pp-steps p{font-size:15px;line-height:1.55;color:#C9C2B4}
+/* contact */
+.pp-end{display:grid;gap:36px}
+.pp-end h2{font:400 clamp(2.8rem,7vw,6.6rem)/.92 var(--serif);letter-spacing:-.04em;max-width:13ch}
+.pp-end h2 em{font-style:italic}
+.pp-end-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;border-top:1px solid var(--rule);padding-top:28px}
+.pp-who{display:grid;gap:4px}
+.pp-who b{font:400 1.6rem/1.1 var(--serif)}
+.pp-who a{font:500 13px var(--mono);color:var(--ink-2)}
+.pp-foot{border-top:1px solid var(--rule);padding-block:22px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:500 11px/1.5 var(--mono);color:var(--ink-2)}
+.pp-err{padding:20vh 0;text-align:center}
+@media print{
+  .pp-noprint,.pp-bar{display:none!important}
+  body{background:#fff}
+  .pp-cover,.pp-sec{break-inside:avoid-page}
+  .pp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rc{break-inside:avoid}
+  .pp-aud .pp-a{display:grid!important}
+  .pp-aud summary{display:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="pp-bar pp-noprint"><div class="wrap pp-bar-in"><a class="logo" href="index.html" aria-label="Aster"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0C53 34 66 47 100 50 66 53 53 66 50 100 47 66 34 53 0 50 34 47 47 34 50 0Z"/></svg><span>ASTER</span></a><div class="pp-bar-r"><span class="pp-for" id="bar-for"></span><button class="btn btn--sm btn--ghost" type="button" id="pdf">PDF</button><a class="btn btn--sm" id="bar-cta" href="#contact">Répondre</a></div></div></header>
+<main id="main"></main>
+<script>
+(async () => {
+  const main = document.getElementById('main');
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  async function unpack(s) {
+    const kind = s[0], b = s.slice(1).replace(/-/g, '+').replace(/_/g, '/');
+    const bytes = Uint8Array.from(atob(b + '==='.slice((b.length + 3) % 4)), c => c.charCodeAt(0));
+    if (kind === 'j') return JSON.parse(new TextDecoder().decode(bytes));
+    const out = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer();
+    return JSON.parse(new TextDecoder().decode(out));
+  }
+  let P;
+  try { const h = decodeURIComponent(location.hash.slice(1)); P = await unpack(h.slice(h.indexOf('~') + 1)); }
+  catch (e) { main.innerHTML = '<p class="pp-err body-l wrap">Ce lien de proposition est incomplet ou n’est plus valide. / This proposal link is incomplete or no longer valid.</p>'; return; }
+  const fr = P.l !== 'en', loc = fr ? 'fr-FR' : 'en-GB';
+  document.documentElement.lang = fr ? 'fr' : 'en';
+  const L = fr ? {
+    eb: 'Proposition confidentielle', for: 'Une sélection de créateurs pour', tal: 'créateurs proposés', aud: 'audience cumulée', mk: 'pays couverts', date: 'préparée le',
+    whyEb: 'Pourquoi Aster', whyH: 'Une agence, <em>pas un catalogue.</em>', whyP: 'Aster connecte votre marque aux créateurs et streamers les plus adaptés, imagine les idées créatives et pilote toute l’exécution. Un seul interlocuteur, un forfait fixé à l’avance, un rapport à la fin.',
+    why: [['La stratégie d’abord', 'Des objectifs et des KPI clairs avant tout casting.'], ['Les bons talents', 'Choisis sur leur audience réelle, puis contactés pour vous.'], ['Création & exécution', 'Idées, production, publication : tout est géré.'], ['Un forfait fixe', 'Fixé avant le lancement, jamais indexé sur vos ventes.']],
+    sixH: 'Aster × 6ixBuzz TV', sixP: 'Nos campagnes peuvent être amplifiées sur les canaux de 6ixBuzz TV, première publication sociale du Canada : 3,6 M d’abonnés et un studio de production intégré.',
+    net1: 'créateurs dans le réseau', net2: 'abonnés cumulés',
+    selEb: 'La sélection', selH: 'Les créateurs <em>retenus pour vous.</em>', selP: 'Chaque profil a été choisi pour votre demande. Ouvrez les stats d’audience pour voir qui les suit : âge, genre, pays, langues et centres d’intérêt.',
+    a: 'Audience', eng: 'Engagement', lng: 'Langues', stats: 'Stats d’audience', cred: 'Crédibilité', w: 'Femmes', m: 'Hommes', age: 'Âge principal', ctry: 'Pays', lang: 'Langues', int: 'Centres d’intérêt', rates: 'Tarifs indicatifs',
+    stEb: 'La suite', stH: 'De la sélection <em>au lancement.</em>',
+    steps: [['Vos favoris', 'Dites-nous quels créateurs vous retenez, et ceux que vous voulez écarter.'], ['Confirmation', 'Nous confirmons disponibilités, livrables et conditions avec chaque talent ou son représentant.'], ['Brief & création', 'Nous écrivons le brief créatif avec vous, puis validons chaque contenu avant publication.'], ['Lancement & rapport', 'Publication, suivi en temps réel et rapport final face aux objectifs fixés.']],
+    endH: 'Parlons de <em>votre campagne.</em>', cta: 'Répondre à la proposition', contact: 'Votre contact', pdf: 'Télécharger en PDF',
+    note: 'Créateurs indépendants, contactés en direct ou via leurs représentants. Disponibilités, livrables et tarifs à confirmer pour chaque talent. Document confidentiel, préparé pour votre usage interne.',
+    sec: { ecommerce: 'E-commerce', hospitality: 'Hôtellerie', 'crypto-fintech': 'Crypto & fintech' }
+  } : {
+    eb: 'Confidential proposal', for: 'A creator selection for', tal: 'proposed creators', aud: 'combined audience', mk: 'countries covered', date: 'prepared on',
+    whyEb: 'Why Aster', whyH: 'An agency, <em>not a catalogue.</em>', whyP: 'Aster connects your brand with the best-suited creators and streamers, comes up with the creative ideas and runs the full execution. One point of contact, a flat fee agreed upfront, a report at the end.',
+    why: [['Strategy first', 'Clear objectives and KPIs before any casting.'], ['The right talent', 'Chosen on real audience, then reached for you.'], ['Creative & execution', 'Ideas, production, publishing: all handled.'], ['One flat fee', 'Fixed before launch, never indexed on your sales.']],
+    sixH: 'Aster × 6ixBuzz TV', sixP: 'Our campaigns can be amplified on the channels of 6ixBuzz TV, Canada’s leading social media publication: 3.6M followers and an in-house production studio.',
+    net1: 'creators in the network', net2: 'combined followers',
+    selEb: 'The selection', selH: 'The creators <em>picked for you.</em>', selP: 'Each profile was chosen for your request. Open the audience stats to see who follows them: age, gender, countries, languages and interests.',
+    a: 'Audience', eng: 'Engagement', lng: 'Languages', stats: 'Audience stats', cred: 'Credibility', w: 'Women', m: 'Men', age: 'Main age group', ctry: 'Countries', lang: 'Languages', int: 'Interests', rates: 'Indicative rates',
+    stEb: 'Next steps', stH: 'From selection <em>to launch.</em>',
+    steps: [['Your picks', 'Tell us which creators you want to keep, and which to set aside.'], ['Confirmation', 'We confirm availability, deliverables and terms with each talent or their representative.'], ['Brief & creative', 'We write the creative brief with you, then approve every piece of content before it goes live.'], ['Launch & report', 'Publishing, real-time tracking and a final report against the agreed objectives.']],
+    endH: 'Let’s talk about <em>your campaign.</em>', cta: 'Reply to this proposal', contact: 'Your contact', pdf: 'Download as PDF',
+    note: 'Independent creators, reached directly or through their representatives. Availability, deliverables and rates to be confirmed for each talent. Confidential document, prepared for your internal use.',
+    sec: { ecommerce: 'E-commerce', hospitality: 'Hospitality', 'crypto-fintech': 'Crypto & fintech' }
+  };
+  const num = v => v == null ? '—' : new Intl.NumberFormat(loc, { notation: 'compact', maximumFractionDigits: 1 }).format(v);
+  const pct = v => v == null ? '—' : new Intl.NumberFormat(loc, { maximumFractionDigits: 1 }).format(v) + (fr ? ' %' : '%');
+  const dn = (type, v) => { try { const s = new Intl.DisplayNames([fr ? 'fr' : 'en'], { type }).of(v); return s.charAt(0).toUpperCase() + s.slice(1); } catch (e) { return v; } };
+  const PF = { instagram: 'Instagram', tiktok: 'TikTok', twitch: 'Twitch', kick: 'Kick', x: 'X' };
+  const COL = { instagram: 'var(--ink)', tiktok: 'oklch(.66 .12 38)', twitch: 'oklch(.6 .14 300)', kick: 'oklch(.72 .16 145)', x: '#6B6559' };
+  const aud = t => t.p.reduce((s, p) => s + (p.f || 0), 0);
+  const tot = P.t.reduce((s, t) => s + aud(t), 0);
+  const nC = new Set(P.t.map(t => t.c)).size;
+  const mail = P.em || 'contact@agencyaster.com';
+  const initials = t => ((t.n || t.h.replace('@', '')).split(/[\s._]+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('') || '?').toUpperCase();
+  const safeImg = u => /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(u || '') ? u : '';
+  document.title = `${L.for} ${P.n} — Aster`;
+  const date = new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(P.d));
+  const rows = (title, arr, map) => arr && arr.length ? `<div><h4>${title}</h4>${arr.map(([k, v]) => `<div class="pp-r"><span>${esc(map ? map(k) : k)}</span><span class="b"><i style="width:${Math.min(100, +v || 0)}%"></i></span><span class="v">${pct(v)}</span></div>`).join('')}</div>` : '';
+  const card = (t, i) => {
+    const a = aud(t), pfs = t.p.filter(p => p.f), nm = esc(t.n || t.h), ph = safeImg(t.ph);
+    const A = t.a ? Object.entries(t.a).map(([pf, x]) => `<div class="pp-a"><h4>${PF[pf] || esc(pf)}${x.cr != null ? ` · ${L.cred} ${pct(x.cr)}` : ''}</h4>
+      ${x.f != null && x.m != null ? `<div class="pp-g"><span style="flex:${+x.f || 1}">${L.w} ${pct(x.f)}</span><span style="flex:${+x.m || 1}">${L.m} ${pct(x.m)}</span></div>` : ''}
+      ${x.ag ? `<p class="mono">${L.age} ${esc(String(x.ag).replace('-', '–'))}</p>` : ''}${rows(L.ctry, x.co, c => dn('region', c))}${rows(L.lang, x.la, c => dn('language', c))}${rows(L.int, x.in)}</div>`).join('') : '';
+    return `<article class="rc">
+      <div class="rc-top"><span class="rc-rk">${String(i + 1).padStart(2, '0')}</span><span class="rc-geo">${esc(t.c)}<i>${esc(dn('region', t.c))}</i></span></div>
+      <div class="pp-id"><span class="pp-av">${ph ? `<img src="${ph}" alt="">` : esc(initials(t))}</span><div class="rc-id"><h3 class="rc-nm${t.n ? '' : ' is-h'}">${t.i ? `<a href="${esc(t.i)}" target="_blank" rel="noopener">${nm}</a>` : nm}</h3><span class="rc-hd">${esc(t.h)}${t.v ? ' <b>✓</b>' : ''}</span></div></div>
+      <div class="rc-big"><b>${a ? num(a) : '—'}</b><span>${L.a}</span></div>
+      ${pfs.length ? `<div class="rc-bar" aria-hidden="true">${pfs.map(p => `<i class="rc-s" style="flex:${p.f};background:${COL[p.id] || 'var(--ink)'}"></i>`).join('')}</div>` : ''}
+      <ul class="rc-leg">${t.p.map(p => `<li><i class="rc-k" style="background:${COL[p.id] || 'var(--ink)'}"></i>${PF[p.id] || esc(p.id)}<b>${num(p.f)}</b></li>`).join('')}</ul>
+      <dl class="rc-kv"><div><dt>${L.eng}</dt><dd>${t.e == null ? '—' : pct(t.e)}</dd></div><div><dt>${L.lng}</dt><dd>${(t.l || []).map(x => esc(x).toUpperCase()).join(' · ') || '—'}</dd></div></dl>
+      ${t.k && t.k.length ? `<ul class="rc-cats">${t.k.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+      ${t.r ? `<p class="pp-rates"><b>${L.rates} :</b> ${esc(t.r)}</p>` : ''}
+      <div class="rc-act">${A ? `<details class="pp-aud" style="flex:1"><summary>${L.stats}</summary>${A}</details>` : ''}${t.i ? `<a class="rc-ig" href="${esc(t.i)}" target="_blank" rel="noopener">Instagram ↗</a>` : ''}</div>
+    </article>`;
+  };
+  const subject = encodeURIComponent(`${fr ? 'Proposition Aster' : 'Aster proposal'} — ${P.n}`);
+  const arrow = '<svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5"/></svg>';
+  const mailto = `mailto:${encodeURIComponent(mail)}?subject=${subject}`;
+  main.innerHTML = `
+  <section class="pp-cover"><svg class="pp-star" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0C53 34 66 47 100 50 66 53 53 66 50 100 47 66 34 53 0 50 34 47 47 34 50 0Z"/></svg>
+    <div class="wrap pp-cover-in">
+      <p class="pp-eb"><i></i>${L.eb}</p>
+      <h1 class="pp-h"><span style="display:block;font-size:.34em;letter-spacing:-.01em;color:#CFC8BA;margin-bottom:.5em">${L.for}</span><em>${esc(P.n)}</em></h1>
+      ${P.m ? `<p class="pp-msg">${esc(P.m)}</p>` : ''}
+      <dl class="pp-kpi"><div><dt>${P.t.length}</dt><dd>${L.tal}</dd></div><div><dt>${num(tot)}</dt><dd>${L.aud}</dd></div><div><dt>${nC}</dt><dd>${L.mk}</dd></div><div><dt style="font-size:clamp(1.4rem,2.2vw,1.9rem);padding-top:.3em">${esc(date)}</dt><dd>${L.date}</dd></div></dl>
+      <div class="pp-cover-foot"><span>Aster × 6ixBuzz TV</span><span>${esc(P.w ? P.w + ' · ' : '')}${esc(mail)}</span></div>
+    </div></section>
+
+  <section class="pp-sec"><div class="wrap">
+    <div class="pp-sh"><p class="eyebrow"><span class="num">(01)</span>${L.whyEb}</p><div><h2 class="h2">${L.whyH}</h2><p class="body-l">${L.whyP}</p></div></div>
+    <ol class="pp-why">${L.why.map((w, i) => `<li><b>0${i + 1}</b><h3>${w[0]}</h3><p>${w[1]}</p></li>`).join('')}</ol>
+    <div class="pp-proof"><div class="pp-6ix"><img src="assets/img/6ixbuzz-wordmark.png" alt="6ixBuzz TV"><p><strong>${L.sixH}</strong>${L.sixP}</p></div>
+      <div class="pp-net"><div><b>270+</b><span>${L.net1}</span></div><div><b>460M+</b><span>${L.net2}</span></div></div></div>
+  </div></section>
+
+  <section class="pp-sec pp-sel"><div class="wrap">
+    <div class="pp-sh"><p class="eyebrow"><span class="num">(02)</span>${L.selEb}</p><div><h2 class="h2">${L.selH}</h2><p class="body-l">${L.selP}</p></div></div>
+    <div class="pp-grid">${P.t.map(card).join('')}</div>
+  </div></section>
+
+  <section class="pp-sec sec--ink" style="background:var(--ink);color:var(--ivory)"><div class="wrap">
+    <div class="pp-sh"><p class="eyebrow" style="color:#BDB6A8"><span class="num" style="color:var(--ivory)">(03)</span>${L.stEb}</p><div><h2 class="h2">${L.stH}</h2></div></div>
+    <ol class="pp-steps">${L.steps.map((s, i) => `<li><b>0${i + 1}</b><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('')}</ol>
+  </div></section>
+
+  <section class="pp-sec" id="contact"><div class="wrap pp-end">
+    <h2>${L.endH}</h2>
+    <div class="pp-end-row"><div class="pp-who"><span class="fl">${L.contact}</span><b>${esc(P.w || 'Aster')}</b><a href="${mailto}">${esc(mail)}</a></div><a class="btn" href="${mailto}">${L.cta}${arrow}</a></div>
+  </div></section>
+  <div class="wrap pp-foot"><span>© ${new Date(P.d).getFullYear()} Aster — JHP Consulting FZ-LLC</span><span style="max-width:52em">${L.note}</span></div>`;
+  document.getElementById('bar-for').textContent = `${fr ? 'Pour' : 'For'} ${P.n}`;
+  const cta = document.getElementById('bar-cta'); cta.textContent = fr ? 'Répondre' : 'Reply'; cta.href = mailto;
+  const b = document.getElementById('pdf'); b.title = L.pdf;
+  b.addEventListener('click', () => { document.querySelectorAll('.pp-aud').forEach(d => { d.open = true; }); window.print(); });
+})();
+</script>
+</body>
+</html>

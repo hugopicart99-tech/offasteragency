@@ -1,0 +1,9874 @@
+{
+ "_lisezmoi": "ROSTER FRANCE. Remplissez pour chaque talent : name (nom affiché, sinon le pseudo est utilisé), languages, platforms[].followers (nombre), engagement (%), categories (fr/en), sectors (ecommerce | hospitality | crypto-fintech). Les champs vides s'affichent « à compléter » ; un talent sans secteur n'apparaît pas sur les pages secteurs. Aucun tarif n'est affiché. Optionnel : platforms[].engagement (%), platforms[].url ; audience { source, <plateforme> : { credibility, followers|engaged : { female, male, agePeak, countries [[ISO, %]], languages [[code, %]], interests { fr|en : [[libellé, %]] } } } } — voir @marinebernacki comme modèle ; ajoute un bouton « Voir le profil ». Règle : ne jamais ajouter de chaîne YouTube ni de compte Snapchat pour les talents.",
+ "talents": [
+  {
+   "id": "vitalythegoat",
+   "handle": "@vitalythegoat",
+   "instagram": "https://www.instagram.com/vitalythegoat/",
+   "country": "US",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Vitaly Zdorovetskiy",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 774000,
+     "engagement": 1.41
+    }
+   ],
+   "engagement": 1.41,
+   "languages": [
+    "en",
+    "ru"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Divertissement",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Entertainment",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 67.8,
+     "followers": {
+      "female": 34.8,
+      "male": 65.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "KZ",
+        29.5
+       ],
+       [
+        "US",
+        14.5
+       ],
+       [
+        "RU",
+        13.8
+       ]
+      ],
+      "languages": [
+       [
+        "ru",
+        40.9
+       ],
+       [
+        "en",
+        33.3
+       ],
+       [
+        "kk",
+        7.68
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         48.2
+        ],
+        [
+         "Amis & famille",
+         37.3
+        ],
+        [
+         "Voyage",
+         32.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         48.2
+        ],
+        [
+         "Friends & family",
+         37.3
+        ],
+        [
+         "Travel",
+         32.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "thefazeadapt",
+   "handle": "@thefazeadapt",
+   "instagram": "https://www.instagram.com/thefazeadapt/",
+   "country": "US",
+   "photo": "",
+   "name": "FaZe Adapt",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 3060000,
+     "engagement": 3.59
+    },
+    {
+     "id": "tiktok",
+     "followers": 2100000,
+     "engagement": 7.93,
+     "handle": "@fazeadapt",
+     "url": "https://www.tiktok.com/@fazeadapt"
+    }
+   ],
+   "engagement": 3.59,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Gaming",
+     "Humour",
+     "Lifestyle"
+    ],
+    "en": [
+     "Gaming",
+     "Comedy",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 76.1,
+     "followers": {
+      "female": 15.6,
+      "male": 84.4,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        64.7
+       ],
+       [
+        "GB",
+        7.59
+       ],
+       [
+        "CA",
+        3.96
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        91.9
+       ],
+       [
+        "es",
+        2.07
+       ],
+       [
+        "ar",
+        0.92
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         30.6
+        ],
+        [
+         "Gaming",
+         22.9
+        ],
+        [
+         "Automobile",
+         22.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         30.6
+        ],
+        [
+         "Gaming",
+         22.9
+        ],
+        [
+         "Vehicles",
+         22.2
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 11.8,
+      "male": 88.2,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        72.9
+       ],
+       [
+        "CA",
+        5.05
+       ],
+       [
+        "GB",
+        4.23
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        94.8
+       ],
+       [
+        "es",
+        1.42
+       ],
+       [
+        "de",
+        1.04
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         32.3
+        ],
+        [
+         "TV & cinéma",
+         26
+        ],
+        [
+         "Automobile",
+         18.5
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         32.3
+        ],
+        [
+         "TV & film",
+         26
+        ],
+        [
+         "Vehicles",
+         18.5
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 14.5,
+      "male": 85.5,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        64.9
+       ],
+       [
+        "GB",
+        11.6
+       ],
+       [
+        "CA",
+        5.13
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        95.6
+       ],
+       [
+        "es",
+        0.86
+       ],
+       [
+        "nl",
+        0.67
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "photo": "",
+   "id": "marlon3lg",
+   "handle": "@marlon3lg",
+   "instagram": "https://www.instagram.com/marlon3lg/",
+   "country": "US",
+   "name": "Marlon",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 5880000,
+     "engagement": 1.67
+    },
+    {
+     "id": "tiktok",
+     "followers": 6200000,
+     "engagement": null,
+     "handle": "@marlon3lg",
+     "url": "https://www.tiktok.com/@marlon3lg"
+    }
+   ],
+   "engagement": 1.67,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Mode"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Fashion"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 82.8,
+     "followers": {
+      "female": 80.9,
+      "male": 19.1,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        36
+       ],
+       [
+        "GB",
+        9.56
+       ],
+       [
+        "IT",
+        6.13
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        66.6
+       ],
+       [
+        "es",
+        9.5
+       ],
+       [
+        "it",
+        4.76
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         40.6
+        ],
+        [
+         "Sport & fitness",
+         25.7
+        ],
+        [
+         "Amis & famille",
+         24.7
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         40.6
+        ],
+        [
+         "Sport & fitness",
+         25.7
+        ],
+        [
+         "Friends & family",
+         24.7
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 49.4,
+      "male": 50.6,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        28.6
+       ],
+       [
+        "GB",
+        6.51
+       ],
+       [
+        "IT",
+        5.56
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        56.9
+       ],
+       [
+        "es",
+        12
+       ],
+       [
+        "it",
+        5.17
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "therealjaycincoo",
+   "handle": "@therealjaycincoo",
+   "instagram": "https://www.instagram.com/therealjaycincoo/",
+   "country": "US",
+   "photo": "",
+   "name": "Jay Cinco",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 996000,
+     "engagement": 11
+    }
+   ],
+   "engagement": 11,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Sport"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Sports"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 79.4,
+     "followers": {
+      "female": 78.5,
+      "male": 21.5,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        84.2
+       ],
+       [
+        "JM",
+        1.44
+       ],
+       [
+        "GB",
+        1.27
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.9
+       ],
+       [
+        "fr",
+        0.7
+       ],
+       [
+        "es",
+        0.52
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         32.9
+        ],
+        [
+         "Amis & famille",
+         18.8
+        ],
+        [
+         "Musique",
+         18.4
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         32.9
+        ],
+        [
+         "Friends & family",
+         18.8
+        ],
+        [
+         "Music",
+         18.4
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 43.3,
+      "male": 56.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        77.2
+       ],
+       [
+        "GB",
+        3.42
+       ],
+       [
+        "CA",
+        2.19
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        93.8
+       ],
+       [
+        "fr",
+        1.65
+       ],
+       [
+        "es",
+        1.45
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         36.1
+        ],
+        [
+         "Sport & fitness",
+         30.5
+        ],
+        [
+         "Musique",
+         24.2
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         36.1
+        ],
+        [
+         "Sport & fitness",
+         30.5
+        ],
+        [
+         "Music",
+         24.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "suburbbaby",
+   "handle": "@suburbbaby_",
+   "instagram": "https://www.instagram.com/suburbbaby_/",
+   "country": "US",
+   "photo": "",
+   "name": "Suburb Baby",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 4110000,
+     "engagement": 1
+    }
+   ],
+   "engagement": 1,
+   "languages": [
+    "en"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 76,
+     "followers": {
+      "female": 9.7,
+      "male": 90.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        85.2
+       ],
+       [
+        "CA",
+        2.25
+       ],
+       [
+        "AU",
+        1.06
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.1
+       ],
+       [
+        "fr",
+        0.65
+       ],
+       [
+        "es",
+        0.55
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         52.1
+        ],
+        [
+         "Mode",
+         24.3
+        ],
+        [
+         "Musique",
+         24.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         52.1
+        ],
+        [
+         "Fashion",
+         24.3
+        ],
+        [
+         "Music",
+         24.3
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Sport"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "country": "US",
+   "photo": "",
+   "id": "purpdrank",
+   "handle": "@purpdrank",
+   "instagram": "https://www.instagram.com/purpdrank/",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "name": "Jerry Purpdrank",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 2900000,
+     "engagement": 5.22
+    },
+    {
+     "id": "tiktok",
+     "followers": 2500000,
+     "engagement": 1.4,
+     "handle": "@purpdrank",
+     "url": "https://www.tiktok.com/@purpdrank"
+    }
+   ],
+   "engagement": 5.22,
+   "languages": [
+    "en"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 75.2,
+     "followers": {
+      "female": 27.9,
+      "male": 72.1,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        51.2
+       ],
+       [
+        "GB",
+        3.36
+       ],
+       [
+        "BR",
+        3.08
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        79.8
+       ],
+       [
+        "es",
+        5.69
+       ],
+       [
+        "ar",
+        3.13
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         38.4
+        ],
+        [
+         "Amis & famille",
+         28.6
+        ],
+        [
+         "TV & cinéma",
+         25.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         38.4
+        ],
+        [
+         "Friends & family",
+         28.6
+        ],
+        [
+         "TV & film",
+         25.8
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 35.2,
+      "male": 64.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        49.3
+       ],
+       [
+        "CN",
+        4.87
+       ],
+       [
+        "ID",
+        3.87
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        76.5
+       ],
+       [
+        "es",
+        3.42
+       ],
+       [
+        "id",
+        3.33
+       ]
+      ]
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Musique",
+     "Lifestyle",
+     "Humour"
+    ],
+    "en": [
+     "Music",
+     "Lifestyle",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "country": "US",
+   "photo": "",
+   "id": "cherdleys",
+   "handle": "@cherdleys",
+   "instagram": "https://www.instagram.com/cherdleys/",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "name": "Cherdleys",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 2660000,
+     "engagement": 5.76
+    },
+    {
+     "id": "tiktok",
+     "followers": 4500000,
+     "engagement": 0.87,
+     "handle": "@cherdleys",
+     "url": "https://www.tiktok.com/@cherdleys"
+    }
+   ],
+   "engagement": 5.76,
+   "languages": [
+    "en"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 83.3,
+     "followers": {
+      "female": 19.3,
+      "male": 80.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        73.6
+       ],
+       [
+        "CA",
+        5.62
+       ],
+       [
+        "AU",
+        4.22
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        95.1
+       ],
+       [
+        "es",
+        1.3
+       ],
+       [
+        "fr",
+        0.65
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         40.9
+        ],
+        [
+         "TV & cinéma",
+         30.6
+        ],
+        [
+         "Automobile",
+         28
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         40.9
+        ],
+        [
+         "TV & film",
+         30.6
+        ],
+        [
+         "Vehicles",
+         28
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 27.5,
+      "male": 72.5,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        54
+       ],
+       [
+        "IN",
+        4.04
+       ],
+       [
+        "CA",
+        3.09
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        77.2
+       ],
+       [
+        "es",
+        4.67
+       ],
+       [
+        "de",
+        2.46
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         40.9
+        ],
+        [
+         "TV & cinéma",
+         28.6
+        ],
+        [
+         "Photo & vidéo",
+         27.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         40.9
+        ],
+        [
+         "TV & film",
+         28.6
+        ],
+        [
+         "Camera & photography",
+         27.8
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 26.9,
+      "male": 73.1,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        66.6
+       ],
+       [
+        "CA",
+        3.81
+       ],
+       [
+        "AU",
+        2.91
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        86.5
+       ],
+       [
+        "fr",
+        2.5
+       ],
+       [
+        "es",
+        2.47
+       ]
+      ]
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle"
+    ]
+   }
+  },
+  {
+   "country": "US",
+   "photo": "",
+   "id": "abiud-sando",
+   "handle": "@abiud_sando",
+   "instagram": "https://www.instagram.com/abiud_sando/",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "name": "Abiud Sando",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 2130000,
+     "engagement": 0.26
+    },
+    {
+     "id": "tiktok",
+     "followers": 8900000,
+     "engagement": 0.56,
+     "handle": "@abiud_sando",
+     "url": "https://www.tiktok.com/@abiud_sando"
+    }
+   ],
+   "engagement": 0.26,
+   "languages": [
+    "en",
+    "es"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 67.6,
+     "followers": {
+      "female": 68,
+      "male": 32,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        83.4
+       ],
+       [
+        "MX",
+        4.34
+       ],
+       [
+        "BR",
+        0.99
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        76.9
+       ],
+       [
+        "es",
+        17.9
+       ],
+       [
+        "ar",
+        1.45
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Amis & famille",
+         50.4
+        ],
+        [
+         "Jouets & enfants",
+         45.5
+        ],
+        [
+         "Sport & fitness",
+         41.3
+        ]
+       ],
+       "en": [
+        [
+         "Friends & family",
+         50.4
+        ],
+        [
+         "Toys & children",
+         45.5
+        ],
+        [
+         "Sport & fitness",
+         41.3
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 39.4,
+      "male": 60.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        32
+       ],
+       [
+        "MX",
+        16.8
+       ],
+       [
+        "IN",
+        12.9
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        41.2
+       ],
+       [
+        "es",
+        36.7
+       ],
+       [
+        "pt",
+        9.39
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         45.2
+        ],
+        [
+         "Amis & famille",
+         38.7
+        ],
+        [
+         "Jouets & enfants",
+         30.4
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         45.2
+        ],
+        [
+         "Friends & family",
+         38.7
+        ],
+        [
+         "Toys & children",
+         30.4
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 43.5,
+      "male": 56.5,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        32
+       ],
+       [
+        "MX",
+        12.9
+       ],
+       [
+        "BD",
+        3.53
+       ]
+      ],
+      "languages": [
+       [
+        "es",
+        47.2
+       ],
+       [
+        "en",
+        39.1
+       ],
+       [
+        "fr",
+        3.48
+       ]
+      ]
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Divertissement",
+     "Musique",
+     "Lifestyle"
+    ],
+    "en": [
+     "Entertainment",
+     "Music",
+     "Lifestyle"
+    ]
+   }
+  },
+  {
+   "country": "US",
+   "photo": "",
+   "id": "saliimthedream",
+   "handle": "@saliimthedream",
+   "instagram": "https://www.instagram.com/saliimthedream/",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "name": "Saliim The Dream",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1480000,
+     "engagement": null
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 79.9,
+     "followers": {
+      "female": 17.8,
+      "male": 82.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        70.3
+       ],
+       [
+        "CA",
+        4.77
+       ],
+       [
+        "GB",
+        2.52
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        91.7
+       ],
+       [
+        "es",
+        2.03
+       ],
+       [
+        "fr",
+        1.04
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         41.5
+        ],
+        [
+         "Amis & famille",
+         27.5
+        ],
+        [
+         "Mode",
+         26.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         41.5
+        ],
+        [
+         "Friends & family",
+         27.5
+        ],
+        [
+         "Fashion",
+         26.7
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 7.68,
+      "male": 92.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        55.2
+       ],
+       [
+        "CA",
+        6.96
+       ],
+       [
+        "GB",
+        3.72
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        82.3
+       ],
+       [
+        "es",
+        5.9
+       ],
+       [
+        "pt",
+        1.4
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         57.6
+        ],
+        [
+         "Automobile",
+         32.8
+        ],
+        [
+         "Amis & famille",
+         27.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         57.6
+        ],
+        [
+         "Vehicles",
+         32.8
+        ],
+        [
+         "Friends & family",
+         27.8
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Humour",
+     "Sport",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Sports",
+     "Lifestyle"
+    ]
+   }
+  },
+  {
+   "country": "US",
+   "photo": "",
+   "id": "ryan-pownall",
+   "handle": "@itsryanpownall",
+   "instagram": "https://www.instagram.com/itsryanpownall/",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "name": "Ryan Pownall",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1100000,
+     "engagement": 1.34
+    }
+   ],
+   "engagement": 1.34,
+   "languages": [
+    "en"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 68.1,
+     "followers": {
+      "female": 67.3,
+      "male": 32.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "BR",
+        52.6
+       ],
+       [
+        "US",
+        25.7
+       ],
+       [
+        "CA",
+        10.2
+       ]
+      ],
+      "languages": [
+       [
+        "pt",
+        54.8
+       ],
+       [
+        "en",
+        39
+       ],
+       [
+        "es",
+        2.19
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         33.2
+        ],
+        [
+         "Amis & famille",
+         31
+        ],
+        [
+         "Mode",
+         30.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         33.2
+        ],
+        [
+         "Friends & family",
+         31
+        ],
+        [
+         "Fashion",
+         30.3
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 12.7,
+      "male": 87.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        37.8
+       ],
+       [
+        "IN",
+        9.56
+       ],
+       [
+        "ID",
+        4.75
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        70.8
+       ],
+       [
+        "es",
+        5.88
+       ],
+       [
+        "id",
+        2.69
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         54.5
+        ],
+        [
+         "Amis & famille",
+         35.6
+        ],
+        [
+         "Automobile",
+         31.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         54.5
+        ],
+        [
+         "Friends & family",
+         35.6
+        ],
+        [
+         "Vehicles",
+         31.8
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Humour",
+     "Divertissement",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Entertainment",
+     "Lifestyle"
+    ]
+   }
+  },
+  {
+   "country": "US",
+   "photo": "",
+   "id": "freezertarps",
+   "handle": "@freezertarps",
+   "instagram": "https://www.instagram.com/freezertarps/",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "name": "Freezer Tarps",
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1060000,
+     "engagement": 0.78
+    }
+   ],
+   "engagement": 0.78,
+   "languages": [
+    "en"
+   ],
+   "audience": {
+    "instagram": {
+     "credibility": 91.1,
+     "followers": {
+      "female": 3.72,
+      "male": 96.3,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        92.7
+       ],
+       [
+        "CA",
+        3.84
+       ],
+       [
+        "GB",
+        0.42
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        99
+       ],
+       [
+        "es",
+        0.15
+       ],
+       [
+        "fr",
+        0.14
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         47.9
+        ],
+        [
+         "Automobile",
+         24.8
+        ],
+        [
+         "Amis & famille",
+         21.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         47.9
+        ],
+        [
+         "Vehicles",
+         24.8
+        ],
+        [
+         "Friends & family",
+         21.8
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 3.29,
+      "male": 96.7,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        85.7
+       ],
+       [
+        "CA",
+        9.54
+       ],
+       [
+        "GB",
+        0.84
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        98.9
+       ],
+       [
+        "es",
+        0.27
+       ],
+       [
+        "fr",
+        0.23
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         49.7
+        ],
+        [
+         "Amis & famille",
+         26.3
+        ],
+        [
+         "Automobile",
+         25
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         49.7
+        ],
+        [
+         "Friends & family",
+         26.3
+        ],
+        [
+         "Vehicles",
+         25
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "categories": {
+    "fr": [
+     "Sport",
+     "Humour",
+     "Gaming"
+    ],
+    "en": [
+     "Sports",
+     "Comedy",
+     "Gaming"
+    ]
+   }
+  },
+  {
+   "id": "bigjohngolfs",
+   "handle": "@bigjohngolfs",
+   "instagram": "https://www.instagram.com/bigjohngolfs/",
+   "photo": "",
+   "name": "Big John Golfs",
+   "country": "US",
+   "verified": false,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 849000,
+     "engagement": 1.35
+    }
+   ],
+   "engagement": 1.35,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Golf",
+     "Sport",
+     "Lifestyle"
+    ],
+    "en": [
+     "Golf",
+     "Sports",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 88.5,
+     "followers": {
+      "female": 3.4,
+      "male": 96.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        82.8
+       ],
+       [
+        "CA",
+        6.37
+       ],
+       [
+        "GB",
+        2.71
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.9
+       ],
+       [
+        "es",
+        0.46
+       ],
+       [
+        "fr",
+        0.28
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         65.4
+        ],
+        [
+         "Amis & famille",
+         32
+        ],
+        [
+         "Automobile",
+         30.6
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         65.4
+        ],
+        [
+         "Friends & family",
+         32
+        ],
+        [
+         "Vehicles",
+         30.6
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 12.5,
+      "male": 87.5,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        81.5
+       ],
+       [
+        "CA",
+        6.27
+       ],
+       [
+        "GB",
+        2.68
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.4
+       ],
+       [
+        "es",
+        0.65
+       ],
+       [
+        "fr",
+        0.41
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         50.2
+        ],
+        [
+         "Amis & famille",
+         23.7
+        ],
+        [
+         "Automobile",
+         23.5
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         50.2
+        ],
+        [
+         "Friends & family",
+         23.7
+        ],
+        [
+         "Vehicles",
+         23.5
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "davarionjarvelle",
+   "handle": "@davarionjarvelle",
+   "instagram": "https://www.instagram.com/davarionjarvelle/",
+   "photo": "",
+   "name": "Davarion Jarvelle",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 687000,
+     "engagement": 1.73
+    }
+   ],
+   "engagement": 1.73,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Divertissement"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Entertainment"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 85.8,
+     "followers": {
+      "female": 57.4,
+      "male": 42.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        95.5
+       ],
+       [
+        "GB",
+        1.13
+       ],
+       [
+        "DE",
+        0.32
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        99.1
+       ],
+       [
+        "es",
+        0.42
+       ],
+       [
+        "fr",
+        0.21
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         43.1
+        ],
+        [
+         "Musique",
+         39.4
+        ],
+        [
+         "Amis & famille",
+         37.4
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         43.1
+        ],
+        [
+         "Music",
+         39.4
+        ],
+        [
+         "Friends & family",
+         37.4
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 21.3,
+      "male": 78.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        86.5
+       ],
+       [
+        "GB",
+        2.01
+       ],
+       [
+        "CA",
+        1.7
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.8
+       ],
+       [
+        "es",
+        0.73
+       ],
+       [
+        "fr",
+        0.3
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         54.5
+        ],
+        [
+         "Amis & famille",
+         35.7
+        ],
+        [
+         "TV & cinéma",
+         32.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         54.5
+        ],
+        [
+         "Friends & family",
+         35.7
+        ],
+        [
+         "TV & film",
+         32.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "k-showtime",
+   "handle": "@k_showtime",
+   "instagram": "https://www.instagram.com/k_showtime/",
+   "photo": "",
+   "name": "K Showtime",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 562000,
+     "engagement": 5.05
+    }
+   ],
+   "engagement": 5.05,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Basketball",
+     "Sport",
+     "Lifestyle"
+    ],
+    "en": [
+     "Basketball",
+     "Sports",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 78.1,
+     "followers": {
+      "female": 10.7,
+      "male": 89.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        66.1
+       ],
+       [
+        "CA",
+        18.2
+       ],
+       [
+        "GB",
+        1.59
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        94.8
+       ],
+       [
+        "es",
+        1.71
+       ],
+       [
+        "fr",
+        1.08
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         50.3
+        ],
+        [
+         "Mode",
+         26.3
+        ],
+        [
+         "Musique",
+         24.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         50.3
+        ],
+        [
+         "Fashion",
+         26.3
+        ],
+        [
+         "Music",
+         24.9
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 11,
+      "male": 89,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        30.4
+       ],
+       [
+        "ID",
+        18.2
+       ],
+       [
+        "CA",
+        7.52
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        66.8
+       ],
+       [
+        "id",
+        7.96
+       ],
+       [
+        "vi",
+        5.84
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         48.2
+        ],
+        [
+         "Mode",
+         29.7
+        ],
+        [
+         "Musique",
+         25
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         48.2
+        ],
+        [
+         "Fashion",
+         29.7
+        ],
+        [
+         "Music",
+         25
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "pierocgrieco",
+   "handle": "@pierocgrieco",
+   "instagram": "https://www.instagram.com/pierocgrieco/",
+   "photo": "",
+   "name": "Piero Grieco",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 538000,
+     "engagement": 4.25
+    }
+   ],
+   "engagement": 4.25,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Divertissement"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Entertainment"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 71.9,
+     "followers": {
+      "female": 18.8,
+      "male": 81.2,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        41.3
+       ],
+       [
+        "IN",
+        8.75
+       ],
+       [
+        "GB",
+        6.59
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        83.8
+       ],
+       [
+        "it",
+        2.36
+       ],
+       [
+        "es",
+        2.29
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "TV & cinéma",
+         30.2
+        ],
+        [
+         "Sport & fitness",
+         28.2
+        ],
+        [
+         "Art & design",
+         20.4
+        ]
+       ],
+       "en": [
+        [
+         "TV & film",
+         30.2
+        ],
+        [
+         "Sport & fitness",
+         28.2
+        ],
+        [
+         "Art & design",
+         20.4
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "vince-aesthetic",
+   "handle": "@vince_aesthetic",
+   "instagram": "https://www.instagram.com/vince_aesthetic/",
+   "photo": "",
+   "name": "Vince Iannone",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 519000,
+     "engagement": 9.51
+    }
+   ],
+   "engagement": 9.51,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Fitness",
+     "Lifestyle",
+     "Motivation"
+    ],
+    "en": [
+     "Fitness",
+     "Lifestyle",
+     "Motivation"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 78.4,
+     "followers": {
+      "female": 5.57,
+      "male": 94.43,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        61.4
+       ],
+       [
+        "GB",
+        6.2
+       ],
+       [
+        "CA",
+        3.48
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        87
+       ],
+       [
+        "es",
+        3.65
+       ],
+       [
+        "de",
+        1.34
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         68.2
+        ],
+        [
+         "Photo & vidéo",
+         20.6
+        ],
+        [
+         "Automobile",
+         19.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         68.2
+        ],
+        [
+         "Camera & photography",
+         20.6
+        ],
+        [
+         "Vehicles",
+         19.2
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 6.91,
+      "male": 93.09,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        55.1
+       ],
+       [
+        "GB",
+        6.11
+       ],
+       [
+        "CA",
+        4.93
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        82.5
+       ],
+       [
+        "de",
+        3.48
+       ],
+       [
+        "fr",
+        2.71
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         53.6
+        ],
+        [
+         "Automobile",
+         25.2
+        ],
+        [
+         "Amis & famille",
+         21.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         53.6
+        ],
+        [
+         "Vehicles",
+         25.2
+        ],
+        [
+         "Friends & family",
+         21.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "whiteboyem",
+   "handle": "@whiteboyem",
+   "instagram": "https://www.instagram.com/whiteboyem/",
+   "photo": "",
+   "name": "Whiteboyem",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 479000,
+     "engagement": 7.95
+    }
+   ],
+   "engagement": 7.95,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Musique"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Music"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 84.1,
+     "followers": {
+      "female": 47.6,
+      "male": 52.4,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        82.4
+       ],
+       [
+        "CA",
+        2.7
+       ],
+       [
+        "GB",
+        2.33
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        94.9
+       ],
+       [
+        "fr",
+        1.09
+       ],
+       [
+        "es",
+        0.64
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         27.5
+        ],
+        [
+         "Mode",
+         23.1
+        ],
+        [
+         "Musique",
+         18.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         27.5
+        ],
+        [
+         "Fashion",
+         23.1
+        ],
+        [
+         "Music",
+         18.9
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 42.8,
+      "male": 57.2,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        78.6
+       ],
+       [
+        "GB",
+        2.58
+       ],
+       [
+        "CA",
+        1.99
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        93.3
+       ],
+       [
+        "fr",
+        1.51
+       ],
+       [
+        "es",
+        1.24
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         33.4
+        ],
+        [
+         "Sport & fitness",
+         30.6
+        ],
+        [
+         "Musique",
+         19.6
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         33.4
+        ],
+        [
+         "Sport & fitness",
+         30.6
+        ],
+        [
+         "Music",
+         19.6
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "drhobs",
+   "handle": "@drhobs",
+   "instagram": "https://www.instagram.com/drhobs/",
+   "photo": "",
+   "name": "Dr Hobs",
+   "country": "CA",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 387000,
+     "engagement": 31.2
+    }
+   ],
+   "engagement": 31.2,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Famille",
+     "Food",
+     "Lifestyle"
+    ],
+    "en": [
+     "Family",
+     "Food",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 64.8,
+     "followers": {
+      "female": 28,
+      "male": 72,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        54.4
+       ],
+       [
+        "BR",
+        11
+       ],
+       [
+        "CA",
+        9.82
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        81.8
+       ],
+       [
+        "pt",
+        13.2
+       ],
+       [
+        "es",
+        1.2
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         35.2
+        ],
+        [
+         "Amis & famille",
+         24.5
+        ],
+        [
+         "Mode",
+         23
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         35.2
+        ],
+        [
+         "Friends & family",
+         24.5
+        ],
+        [
+         "Fashion",
+         23
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 72.2,
+      "male": 27.8,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "IN",
+        25.7
+       ],
+       [
+        "US",
+        11.5
+       ],
+       [
+        "IT",
+        5.99
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        76
+       ],
+       [
+        "it",
+        4.45
+       ],
+       [
+        "fr",
+        3.41
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Amis & famille",
+         42.7
+        ],
+        [
+         "Photo & vidéo",
+         41.1
+        ],
+        [
+         "Mode",
+         40
+        ]
+       ],
+       "en": [
+        [
+         "Friends & family",
+         42.7
+        ],
+        [
+         "Camera & photography",
+         41.1
+        ],
+        [
+         "Fashion",
+         40
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "johnlferguson",
+   "handle": "@johnlferguson",
+   "instagram": "https://www.instagram.com/johnlferguson/",
+   "photo": "",
+   "name": "John Ferguson",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 284000,
+     "engagement": 1.43
+    }
+   ],
+   "engagement": 1.43,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Sport",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Sports",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 74.7,
+     "followers": {
+      "female": 28.3,
+      "male": 71.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        56.3
+       ],
+       [
+        "CA",
+        6.84
+       ],
+       [
+        "ES",
+        3.28
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        79.3
+       ],
+       [
+        "es",
+        6.4
+       ],
+       [
+        "pt",
+        2.88
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         49.1
+        ],
+        [
+         "Amis & famille",
+         34.5
+        ],
+        [
+         "Automobile",
+         29.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         49.1
+        ],
+        [
+         "Friends & family",
+         34.5
+        ],
+        [
+         "Vehicles",
+         29.9
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 31.7,
+      "male": 68.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        43.3
+       ],
+       [
+        "CA",
+        18.8
+       ],
+       [
+        "GB",
+        3.52
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        79.3
+       ],
+       [
+        "es",
+        4.79
+       ],
+       [
+        "fr",
+        2.79
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         63.4
+        ],
+        [
+         "Amis & famille",
+         33.7
+        ],
+        [
+         "TV & cinéma",
+         31.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         63.4
+        ],
+        [
+         "Friends & family",
+         33.7
+        ],
+        [
+         "TV & film",
+         31.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "kevinhamdan",
+   "handle": "@kevinhamdan",
+   "instagram": "https://www.instagram.com/kevinhamdan/",
+   "photo": "",
+   "name": "Kevin Hamdan",
+   "country": "CA",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1100000,
+     "engagement": 0.45
+    },
+    {
+     "id": "tiktok",
+     "followers": 481000,
+     "engagement": 0.4,
+     "handle": "@kevinhamdan",
+     "url": "https://www.tiktok.com/@kevinhamdan"
+    }
+   ],
+   "engagement": 0.45,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Mentalisme",
+     "Divertissement",
+     "Lifestyle"
+    ],
+    "en": [
+     "Mentalism",
+     "Entertainment",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 89,
+     "followers": {
+      "female": 29.4,
+      "male": 70.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        71.1
+       ],
+       [
+        "US",
+        11.5
+       ],
+       [
+        "BR",
+        2.05
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        93.1
+       ],
+       [
+        "pt",
+        1.83
+       ],
+       [
+        "es",
+        1.69
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Musique",
+         40.6
+        ],
+        [
+         "Sport & fitness",
+         39.2
+        ],
+        [
+         "TV & cinéma",
+         33
+        ]
+       ],
+       "en": [
+        [
+         "Music",
+         40.6
+        ],
+        [
+         "Sport & fitness",
+         39.2
+        ],
+        [
+         "TV & film",
+         33
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 37.5,
+      "male": 62.5,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        54.5
+       ],
+       [
+        "CA",
+        8.43
+       ],
+       [
+        "ZA",
+        8.39
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        94.5
+       ],
+       [
+        "es",
+        1
+       ],
+       [
+        "nl",
+        0.73
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "luv-yves",
+   "handle": "@luv.yves",
+   "instagram": "https://www.instagram.com/luv.yves/",
+   "photo": "",
+   "name": "Yves",
+   "country": "CA",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 704000,
+     "engagement": 3.32
+    }
+   ],
+   "engagement": 3.32,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Mode",
+     "Lifestyle",
+     "Humour"
+    ],
+    "en": [
+     "Fashion",
+     "Lifestyle",
+     "Comedy"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 85.8,
+     "followers": {
+      "female": 69.2,
+      "male": 30.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        28.1
+       ],
+       [
+        "CA",
+        26.1
+       ],
+       [
+        "GB",
+        5.01
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        78.5
+       ],
+       [
+        "fa",
+        4.13
+       ],
+       [
+        "fr",
+        2.91
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         30.5
+        ],
+        [
+         "Sport & fitness",
+         25.3
+        ],
+        [
+         "Photo & vidéo",
+         20.3
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         30.5
+        ],
+        [
+         "Sport & fitness",
+         25.3
+        ],
+        [
+         "Camera & photography",
+         20.3
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 49,
+      "male": 51,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        18.9
+       ],
+       [
+        "CA",
+        15.9
+       ],
+       [
+        "RU",
+        9.07
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        68.5
+       ],
+       [
+        "ru",
+        11.7
+       ],
+       [
+        "fr",
+        2.52
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         29.6
+        ],
+        [
+         "Mode",
+         29.6
+        ],
+        [
+         "Musique",
+         22.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         29.6
+        ],
+        [
+         "Fashion",
+         29.6
+        ],
+        [
+         "Music",
+         22.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "neemanaz",
+   "handle": "@neemanaz",
+   "instagram": "https://www.instagram.com/neemanaz/",
+   "photo": "",
+   "name": "Neema Naz",
+   "country": "CA",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 499000,
+     "engagement": 1.99
+    }
+   ],
+   "engagement": 1.99,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Divertissement"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Entertainment"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 79,
+     "followers": {
+      "female": 45.7,
+      "male": 54.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        33.5
+       ],
+       [
+        "US",
+        22.6
+       ],
+       [
+        "IR",
+        19.8
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        75.1
+       ],
+       [
+        "fa",
+        19.6
+       ],
+       [
+        "de",
+        1.26
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         49.2
+        ],
+        [
+         "Amis & famille",
+         35.5
+        ],
+        [
+         "Musique",
+         32.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         49.2
+        ],
+        [
+         "Friends & family",
+         35.5
+        ],
+        [
+         "Music",
+         32.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "bilaldawson",
+   "handle": "@bilaldawson",
+   "instagram": "https://www.instagram.com/bilaldawson/",
+   "photo": "",
+   "name": "Bilal Dawson",
+   "country": "CA",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 640000,
+     "engagement": 5.21
+    }
+   ],
+   "engagement": 5.21,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Food",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Food",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 76.9,
+     "followers": {
+      "female": 38.8,
+      "male": 61.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        58.6
+       ],
+       [
+        "US",
+        19.1
+       ],
+       [
+        "GB",
+        1.64
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        93.4
+       ],
+       [
+        "es",
+        1.37
+       ],
+       [
+        "fr",
+        1.01
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         47.3
+        ],
+        [
+         "Mode",
+         38.6
+        ],
+        [
+         "Musique",
+         34.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         47.3
+        ],
+        [
+         "Fashion",
+         38.6
+        ],
+        [
+         "Music",
+         34.7
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 36.2,
+      "male": 63.8,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        44.3
+       ],
+       [
+        "IN",
+        12
+       ],
+       [
+        "CA",
+        6.52
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        85
+       ],
+       [
+        "de",
+        2.19
+       ],
+       [
+        "es",
+        1.95
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         37.7
+        ],
+        [
+         "TV & cinéma",
+         35
+        ],
+        [
+         "Restaurants & food",
+         33.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         37.7
+        ],
+        [
+         "TV & film",
+         35
+        ],
+        [
+         "Restaurants & food",
+         33.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "officialnamour",
+   "handle": "@officialnamour",
+   "instagram": "https://www.instagram.com/officialnamour/",
+   "photo": "",
+   "name": "Namour",
+   "country": "CA",
+   "verified": false,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 310000,
+     "engagement": 12.7
+    }
+   ],
+   "engagement": 12.7,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Divertissement"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Entertainment"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 49.5,
+     "followers": {
+      "female": 46.3,
+      "male": 53.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        68.5
+       ],
+       [
+        "US",
+        12.5
+       ],
+       [
+        "GB",
+        1.85
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        87.5
+       ],
+       [
+        "ar",
+        2.45
+       ],
+       [
+        "es",
+        2.22
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         38
+        ],
+        [
+         "Mode",
+         33
+        ],
+        [
+         "Musique",
+         31.4
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         38
+        ],
+        [
+         "Fashion",
+         33
+        ],
+        [
+         "Music",
+         31.4
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 21.4,
+      "male": 78.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        18.2
+       ],
+       [
+        "IN",
+        15.6
+       ],
+       [
+        "US",
+        14.5
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        76.8
+       ],
+       [
+        "id",
+        3.2
+       ],
+       [
+        "ar",
+        2.93
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         39.5
+        ],
+        [
+         "Photo & vidéo",
+         32.2
+        ],
+        [
+         "Mode",
+         32.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         39.5
+        ],
+        [
+         "Camera & photography",
+         32.2
+        ],
+        [
+         "Fashion",
+         32.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "notmarcanthony",
+   "handle": "@notmarcanthony",
+   "instagram": "https://www.instagram.com/notmarcanthony/",
+   "photo": "",
+   "name": "Marc Anthony",
+   "country": "CA",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 231000,
+     "engagement": 3.27
+    },
+    {
+     "id": "tiktok",
+     "followers": 94900,
+     "engagement": 6.44,
+     "handle": "@not_marcanthony",
+     "url": "https://www.tiktok.com/@not_marcanthony"
+    }
+   ],
+   "engagement": 3.27,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Food",
+     "Sport"
+    ],
+    "en": [
+     "Comedy",
+     "Food",
+     "Sports"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 84.4,
+     "followers": {
+      "female": 35.6,
+      "male": 64.4,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        74.7
+       ],
+       [
+        "US",
+        15.9
+       ],
+       [
+        "IT",
+        1.08
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.1
+       ],
+       [
+        "fa",
+        0.66
+       ],
+       [
+        "es",
+        0.63
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         64.3
+        ],
+        [
+         "Restaurants & food",
+         45.3
+        ],
+        [
+         "Amis & famille",
+         44.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         64.3
+        ],
+        [
+         "Restaurants & food",
+         45.3
+        ],
+        [
+         "Friends & family",
+         44.2
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 49.8,
+      "male": 50.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        47.6
+       ],
+       [
+        "CA",
+        36.6
+       ],
+       [
+        "GB",
+        2.3
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        96
+       ],
+       [
+        "it",
+        0.69
+       ],
+       [
+        "es",
+        0.53
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         58.8
+        ],
+        [
+         "Amis & famille",
+         44.8
+        ],
+        [
+         "Restaurants & food",
+         43.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         58.8
+        ],
+        [
+         "Friends & family",
+         44.8
+        ],
+        [
+         "Restaurants & food",
+         43.3
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 55.5,
+      "male": 44.5,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "CA",
+        43.7
+       ],
+       [
+        "US",
+        39.4
+       ],
+       [
+        "AU",
+        6.01
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97
+       ],
+       [
+        "de",
+        0.52
+       ],
+       [
+        "fr",
+        0.43
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "babi",
+   "handle": "@babi_",
+   "instagram": "https://www.instagram.com/babi_/",
+   "photo": "",
+   "name": "Bárbara Passos",
+   "country": "BR",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 7140000,
+     "engagement": 0.33
+    }
+   ],
+   "engagement": 0.33,
+   "languages": [
+    "pt"
+   ],
+   "categories": {
+    "fr": [
+     "Gaming",
+     "Streaming",
+     "Lifestyle"
+    ],
+    "en": [
+     "Gaming",
+     "Streaming",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 80.7,
+     "followers": {
+      "female": 26.2,
+      "male": 73.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "BR",
+        97.3
+       ],
+       [
+        "US",
+        0.61
+       ],
+       [
+        "PT",
+        0.52
+       ]
+      ],
+      "languages": [
+       [
+        "pt",
+        96.2
+       ],
+       [
+        "en",
+        2.21
+       ],
+       [
+        "es",
+        0.52
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Gaming",
+         18.3
+        ],
+        [
+         "Sport & fitness",
+         17.8
+        ],
+        [
+         "Mode",
+         15.4
+        ]
+       ],
+       "en": [
+        [
+         "Gaming",
+         18.3
+        ],
+        [
+         "Sport & fitness",
+         17.8
+        ],
+        [
+         "Fashion",
+         15.4
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 47,
+      "male": 53,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "BR",
+        96.1
+       ],
+       [
+        "US",
+        0.77
+       ],
+       [
+        "PT",
+        0.43
+       ]
+      ],
+      "languages": [
+       [
+        "pt",
+        94.4
+       ],
+       [
+        "en",
+        2.91
+       ],
+       [
+        "es",
+        0.58
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         25.7
+        ],
+        [
+         "Amis & famille",
+         21.7
+        ],
+        [
+         "TV & cinéma",
+         17.4
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         25.7
+        ],
+        [
+         "Friends & family",
+         21.7
+        ],
+        [
+         "TV & film",
+         17.4
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "mewsttv",
+   "handle": "@mewsttv",
+   "instagram": "https://www.instagram.com/mewsttv/",
+   "photo": "",
+   "name": "Mews",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 569000,
+     "engagement": 3.95
+    },
+    {
+     "id": "tiktok",
+     "followers": 3200000,
+     "engagement": 0.78,
+     "handle": "@mews",
+     "url": "https://www.tiktok.com/@mews"
+    }
+   ],
+   "engagement": 3.95,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Gaming",
+     "Streaming",
+     "Anime"
+    ],
+    "en": [
+     "Gaming",
+     "Streaming",
+     "Anime"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 73.8,
+     "followers": {
+      "female": 18.3,
+      "male": 81.7,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        47.9
+       ],
+       [
+        "GB",
+        6.98
+       ],
+       [
+        "AU",
+        3.79
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        80.3
+       ],
+       [
+        "es",
+        5.4
+       ],
+       [
+        "fr",
+        2.55
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Gaming",
+         47.4
+        ],
+        [
+         "Sport & fitness",
+         24.6
+        ],
+        [
+         "TV & cinéma",
+         18.9
+        ]
+       ],
+       "en": [
+        [
+         "Gaming",
+         47.4
+        ],
+        [
+         "Sport & fitness",
+         24.6
+        ],
+        [
+         "TV & film",
+         18.9
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 12.7,
+      "male": 87.3,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        50.9
+       ],
+       [
+        "IN",
+        7.18
+       ],
+       [
+        "ID",
+        4.32
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        79.2
+       ],
+       [
+        "es",
+        3.98
+       ],
+       [
+        "pt",
+        2.17
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         43.9
+        ],
+        [
+         "TV & cinéma",
+         38
+        ],
+        [
+         "Musique",
+         24.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         43.9
+        ],
+        [
+         "TV & film",
+         38
+        ],
+        [
+         "Music",
+         24.3
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 18.8,
+      "male": 81.2,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        53.5
+       ],
+       [
+        "GB",
+        14.4
+       ],
+       [
+        "CA",
+        4.29
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        88.2
+       ],
+       [
+        "de",
+        2.38
+       ],
+       [
+        "es",
+        1.84
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "theemyanicole",
+   "handle": "@theemyanicole",
+   "instagram": "https://www.instagram.com/theemyanicole/",
+   "photo": "",
+   "name": "Mya Nicole",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1940000,
+     "engagement": 5.01
+    }
+   ],
+   "engagement": 5.01,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Lifestyle",
+     "Divertissement"
+    ],
+    "en": [
+     "Comedy",
+     "Lifestyle",
+     "Entertainment"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 78,
+     "followers": {
+      "female": 62.2,
+      "male": 37.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        84.9
+       ],
+       [
+        "IN",
+        1.18
+       ],
+       [
+        "NG",
+        1.18
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        96.1
+       ],
+       [
+        "fr",
+        1.09
+       ],
+       [
+        "pt",
+        0.67
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Art & design",
+         21.4
+        ],
+        [
+         "Amis & famille",
+         19.8
+        ],
+        [
+         "Sport & fitness",
+         19.3
+        ]
+       ],
+       "en": [
+        [
+         "Art & design",
+         21.4
+        ],
+        [
+         "Friends & family",
+         19.8
+        ],
+        [
+         "Sport & fitness",
+         19.3
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 85.2,
+      "male": 14.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        89.9
+       ],
+       [
+        "CA",
+        1.15
+       ],
+       [
+        "GB",
+        1.01
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.5
+       ],
+       [
+        "fr",
+        1.45
+       ],
+       [
+        "pt",
+        0.23
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Art & design",
+         45.9
+        ],
+        [
+         "Mode",
+         25.7
+        ],
+        [
+         "Amis & famille",
+         22.3
+        ]
+       ],
+       "en": [
+        [
+         "Art & design",
+         45.9
+        ],
+        [
+         "Fashion",
+         25.7
+        ],
+        [
+         "Friends & family",
+         22.3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "silky-durag",
+   "handle": "@silky.durag",
+   "instagram": "https://www.instagram.com/silky.durag/",
+   "photo": "",
+   "name": "Silky",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 325000,
+     "engagement": 8.41
+    }
+   ],
+   "engagement": 8.41,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Humour",
+     "Musique",
+     "Lifestyle"
+    ],
+    "en": [
+     "Comedy",
+     "Music",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 75.5,
+     "followers": {
+      "female": 14.4,
+      "male": 85.6,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        80
+       ],
+       [
+        "CA",
+        3.36
+       ],
+       [
+        "GB",
+        2.7
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        96.3
+       ],
+       [
+        "es",
+        0.6
+       ],
+       [
+        "fr",
+        0.51
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         31.1
+        ],
+        [
+         "Mode",
+         23
+        ],
+        [
+         "Musique",
+         21
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         31.1
+        ],
+        [
+         "Fashion",
+         23
+        ],
+        [
+         "Music",
+         21
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "thuggerthugger1",
+   "handle": "@thuggerthugger1",
+   "instagram": "https://www.instagram.com/thuggerthugger1/",
+   "photo": "",
+   "name": "Young Thug",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 9910000,
+     "engagement": 1.02
+    }
+   ],
+   "engagement": 1.02,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 74.7,
+     "followers": {
+      "female": 30.9,
+      "male": 69.1,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        62.7
+       ],
+       [
+        "NG",
+        3.51
+       ],
+       [
+        "ZA",
+        2.45
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        86.1
+       ],
+       [
+        "pt",
+        2.67
+       ],
+       [
+        "es",
+        2.52
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         30.1
+        ],
+        [
+         "Musique",
+         29.3
+        ],
+        [
+         "Mode",
+         27
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         30.1
+        ],
+        [
+         "Music",
+         29.3
+        ],
+        [
+         "Fashion",
+         27
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 23.6,
+      "male": 76.4,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        61.7
+       ],
+       [
+        "NG",
+        3.28
+       ],
+       [
+        "FR",
+        2.75
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        87.5
+       ],
+       [
+        "fr",
+        2.93
+       ],
+       [
+        "pt",
+        2.01
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         31
+        ],
+        [
+         "Musique",
+         30.6
+        ],
+        [
+         "Sport & fitness",
+         27.9
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         31
+        ],
+        [
+         "Music",
+         30.6
+        ],
+        [
+         "Sport & fitness",
+         27.9
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "laflare1017",
+   "handle": "@laflare1017",
+   "instagram": "https://www.instagram.com/laflare1017/",
+   "photo": "",
+   "name": "Gucci Mane",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 16000000,
+     "engagement": 0
+    }
+   ],
+   "engagement": 0,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 74.9,
+     "followers": {
+      "female": 36.5,
+      "male": 63.5,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        60.5
+       ],
+       [
+        "NG",
+        3.41
+       ],
+       [
+        "BR",
+        2.88
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        83.2
+       ],
+       [
+        "es",
+        3.57
+       ],
+       [
+        "pt",
+        2.99
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         35.4
+        ],
+        [
+         "Amis & famille",
+         29.4
+        ],
+        [
+         "Mode",
+         28
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         35.4
+        ],
+        [
+         "Friends & family",
+         29.4
+        ],
+        [
+         "Fashion",
+         28
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "fettywap1738",
+   "handle": "@fettywap1738",
+   "instagram": "https://www.instagram.com/fettywap1738/",
+   "photo": "",
+   "name": "Fetty Wap",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 9220000,
+     "engagement": 0.21
+    },
+    {
+     "id": "tiktok",
+     "followers": 2500000,
+     "engagement": 0.37,
+     "handle": "@fettywap",
+     "url": "https://www.tiktok.com/@fettywap"
+    }
+   ],
+   "engagement": 0.21,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 72.2,
+     "followers": {
+      "female": 44.6,
+      "male": 55.4,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        57.5
+       ],
+       [
+        "BR",
+        3.48
+       ],
+       [
+        "NG",
+        2.7
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        79.9
+       ],
+       [
+        "es",
+        4.32
+       ],
+       [
+        "pt",
+        3.48
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         30.7
+        ],
+        [
+         "Amis & famille",
+         29.5
+        ],
+        [
+         "Musique",
+         26.4
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         30.7
+        ],
+        [
+         "Friends & family",
+         29.5
+        ],
+        [
+         "Music",
+         26.4
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 54,
+      "male": 46,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        68.9
+       ],
+       [
+        "GB",
+        5.72
+       ],
+       [
+        "CA",
+        3.28
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        91.2
+       ],
+       [
+        "fr",
+        2.11
+       ],
+       [
+        "es",
+        1.5
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "gunna",
+   "handle": "@gunna",
+   "instagram": "https://www.instagram.com/gunna/",
+   "photo": "",
+   "name": "Gunna",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 6290000,
+     "engagement": 3.5
+    },
+    {
+     "id": "tiktok",
+     "followers": 3000000,
+     "engagement": 3.67,
+     "handle": "@gunna",
+     "url": "https://www.tiktok.com/@gunna"
+    }
+   ],
+   "engagement": 3.5,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 77.9,
+     "followers": {
+      "female": 25.1,
+      "male": 74.9,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        72.2
+       ],
+       [
+        "GB",
+        2.5
+       ],
+       [
+        "CA",
+        2.21
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        90.5
+       ],
+       [
+        "fr",
+        1.97
+       ],
+       [
+        "es",
+        1.54
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         32.1
+        ],
+        [
+         "Sport & fitness",
+         31.6
+        ],
+        [
+         "Musique",
+         28.3
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         32.1
+        ],
+        [
+         "Sport & fitness",
+         31.6
+        ],
+        [
+         "Music",
+         28.3
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 24.6,
+      "male": 75.4,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        63.2
+       ],
+       [
+        "ZA",
+        3.98
+       ],
+       [
+        "NG",
+        2.93
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        86.3
+       ],
+       [
+        "fr",
+        4.54
+       ],
+       [
+        "es",
+        1.6
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "liltjay",
+   "handle": "@liltjay",
+   "instagram": "https://www.instagram.com/liltjay/",
+   "photo": "",
+   "name": "Lil Tjay",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 8110000,
+     "engagement": 2.19
+    }
+   ],
+   "engagement": 2.19,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 78.9,
+     "followers": {
+      "female": 32.2,
+      "male": 67.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        78.5
+       ],
+       [
+        "CA",
+        3.18
+       ],
+       [
+        "GB",
+        2.58
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        94.2
+       ],
+       [
+        "es",
+        1.55
+       ],
+       [
+        "fr",
+        1.14
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         26.6
+        ],
+        [
+         "Musique",
+         25.8
+        ],
+        [
+         "Mode",
+         23.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         26.6
+        ],
+        [
+         "Music",
+         25.8
+        ],
+        [
+         "Fashion",
+         23.9
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 32.4,
+      "male": 67.6,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        68
+       ],
+       [
+        "CA",
+        5.22
+       ],
+       [
+        "GB",
+        5.15
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        92.2
+       ],
+       [
+        "fr",
+        1.69
+       ],
+       [
+        "es",
+        1.59
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         27.5
+        ],
+        [
+         "Musique",
+         24.9
+        ],
+        [
+         "Mode",
+         24.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         27.5
+        ],
+        [
+         "Music",
+         24.9
+        ],
+        [
+         "Fashion",
+         24.3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "liluzivert",
+   "handle": "@liluzivert",
+   "instagram": "https://www.instagram.com/liluzivert/",
+   "photo": "",
+   "name": "Lil Uzi Vert",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 16300000,
+     "engagement": 4.15
+    }
+   ],
+   "engagement": 4.15,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 79.4,
+     "followers": {
+      "female": 31.2,
+      "male": 68.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        60.1
+       ],
+       [
+        "BR",
+        2.81
+       ],
+       [
+        "GB",
+        2.81
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        82.8
+       ],
+       [
+        "es",
+        4.19
+       ],
+       [
+        "pt",
+        2.97
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         29.1
+        ],
+        [
+         "Musique",
+         27.4
+        ],
+        [
+         "Mode",
+         26.6
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         29.1
+        ],
+        [
+         "Music",
+         27.4
+        ],
+        [
+         "Fashion",
+         26.6
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 27.3,
+      "male": 72.7,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        62.5
+       ],
+       [
+        "GB",
+        3.38
+       ],
+       [
+        "CA",
+        2.48
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        84.7
+       ],
+       [
+        "es",
+        3.07
+       ],
+       [
+        "fr",
+        2.34
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         26.5
+        ],
+        [
+         "Sport & fitness",
+         25.8
+        ],
+        [
+         "Musique",
+         25.4
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         26.5
+        ],
+        [
+         "Sport & fitness",
+         25.8
+        ],
+        [
+         "Music",
+         25.4
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "postmalone",
+   "handle": "@postmalone",
+   "instagram": "https://www.instagram.com/postmalone/",
+   "photo": "",
+   "name": "Post Malone",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 26300000,
+     "engagement": 1.06
+    },
+    {
+     "id": "tiktok",
+     "followers": 17600000,
+     "engagement": 1.29,
+     "handle": "@postmalone",
+     "url": "https://www.tiktok.com/@postmalone"
+    }
+   ],
+   "engagement": 1.06,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 81.8,
+     "followers": {
+      "female": 43.1,
+      "male": 56.9,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        41.4
+       ],
+       [
+        "BR",
+        6.33
+       ],
+       [
+        "GB",
+        5.22
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        72.1
+       ],
+       [
+        "es",
+        7.38
+       ],
+       [
+        "pt",
+        6.32
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         37.5
+        ],
+        [
+         "Amis & famille",
+         30.3
+        ],
+        [
+         "Mode",
+         28.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         37.5
+        ],
+        [
+         "Friends & family",
+         30.3
+        ],
+        [
+         "Fashion",
+         28.3
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 50.1,
+      "male": 49.9,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        42
+       ],
+       [
+        "BR",
+        5.15
+       ],
+       [
+        "GB",
+        4.2
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        70.7
+       ],
+       [
+        "es",
+        8.49
+       ],
+       [
+        "pt",
+        5.07
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         34
+        ],
+        [
+         "Amis & famille",
+         30
+        ],
+        [
+         "Mode",
+         27.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         34
+        ],
+        [
+         "Friends & family",
+         30
+        ],
+        [
+         "Fashion",
+         27.8
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 56,
+      "male": 44,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        68.8
+       ],
+       [
+        "GB",
+        3.65
+       ],
+       [
+        "CA",
+        3.52
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        87.3
+       ],
+       [
+        "es",
+        4.23
+       ],
+       [
+        "pt",
+        1.8
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "future",
+   "handle": "@future",
+   "instagram": "https://www.instagram.com/future/",
+   "photo": "",
+   "name": "Future",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 25400000,
+     "engagement": 0
+    }
+   ],
+   "engagement": 0,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 74,
+     "followers": {
+      "female": 36.4,
+      "male": 63.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        53.5
+       ],
+       [
+        "BR",
+        3.65
+       ],
+       [
+        "NG",
+        3.36
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        78.1
+       ],
+       [
+        "es",
+        4.44
+       ],
+       [
+        "pt",
+        4.06
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         31.5
+        ],
+        [
+         "Amis & famille",
+         28.5
+        ],
+        [
+         "Mode",
+         27.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         31.5
+        ],
+        [
+         "Friends & family",
+         28.5
+        ],
+        [
+         "Fashion",
+         27.7
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 24.1,
+      "male": 75.9,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        57.7
+       ],
+       [
+        "NG",
+        4.5
+       ],
+       [
+        "FR",
+        2.55
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        84.9
+       ],
+       [
+        "fr",
+        3.27
+       ],
+       [
+        "es",
+        2.46
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         33.9
+        ],
+        [
+         "Mode",
+         32
+        ],
+        [
+         "Musique",
+         31
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         33.9
+        ],
+        [
+         "Fashion",
+         32
+        ],
+        [
+         "Music",
+         31
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "quavohuncho",
+   "handle": "@quavohuncho",
+   "instagram": "https://www.instagram.com/quavohuncho/",
+   "photo": "",
+   "name": "Quavo",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 22300000,
+     "engagement": 0.66
+    }
+   ],
+   "engagement": 0.66,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 75,
+     "followers": {
+      "female": 33.8,
+      "male": 66.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        51.5
+       ],
+       [
+        "NG",
+        3.94
+       ],
+       [
+        "BR",
+        3.45
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        79.1
+       ],
+       [
+        "es",
+        4.81
+       ],
+       [
+        "pt",
+        3.8
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         33.9
+        ],
+        [
+         "Musique",
+         27.1
+        ],
+        [
+         "Mode",
+         26.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         33.9
+        ],
+        [
+         "Music",
+         27.1
+        ],
+        [
+         "Fashion",
+         26.9
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 30.2,
+      "male": 69.8,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        40.9
+       ],
+       [
+        "BR",
+        6.55
+       ],
+       [
+        "NG",
+        4.99
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        74.5
+       ],
+       [
+        "pt",
+        7.06
+       ],
+       [
+        "es",
+        4.93
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         30.5
+        ],
+        [
+         "Sport & fitness",
+         30.4
+        ],
+        [
+         "Musique",
+         23.9
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         30.5
+        ],
+        [
+         "Sport & fitness",
+         30.4
+        ],
+        [
+         "Music",
+         23.9
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "dababy",
+   "handle": "@dababy",
+   "instagram": "https://www.instagram.com/dababy/",
+   "photo": "",
+   "name": "DaBaby",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 19300000,
+     "engagement": 0.15
+    }
+   ],
+   "engagement": 0.15,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 80.6,
+     "followers": {
+      "female": 39.4,
+      "male": 60.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        79.7
+       ],
+       [
+        "CA",
+        1.76
+       ],
+       [
+        "GB",
+        1.66
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        93.7
+       ],
+       [
+        "es",
+        1.33
+       ],
+       [
+        "fr",
+        1.18
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         29.1
+        ],
+        [
+         "Mode",
+         28.2
+        ],
+        [
+         "Musique",
+         26.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         29.1
+        ],
+        [
+         "Fashion",
+         28.2
+        ],
+        [
+         "Music",
+         26.3
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 38,
+      "male": 62,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        70.2
+       ],
+       [
+        "CA",
+        3.25
+       ],
+       [
+        "FR",
+        2.28
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        90.7
+       ],
+       [
+        "fr",
+        2.33
+       ],
+       [
+        "es",
+        1.75
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         31.6
+        ],
+        [
+         "Mode",
+         28.9
+        ],
+        [
+         "Musique",
+         27.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         31.6
+        ],
+        [
+         "Fashion",
+         28.9
+        ],
+        [
+         "Music",
+         27.3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "tyga",
+   "handle": "@tyga",
+   "instagram": "https://www.instagram.com/tyga/",
+   "photo": "",
+   "name": "Tyga",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 45300000,
+     "engagement": 0.73
+    },
+    {
+     "id": "tiktok",
+     "followers": 11300000,
+     "engagement": 0.27,
+     "handle": "@tyga",
+     "url": "https://www.tiktok.com/@tyga"
+    }
+   ],
+   "engagement": 0.73,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 66.1,
+     "followers": {
+      "female": 44.3,
+      "male": 55.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        30.7
+       ],
+       [
+        "BR",
+        5.89
+       ],
+       [
+        "NG",
+        3.87
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        64
+       ],
+       [
+        "es",
+        9.97
+       ],
+       [
+        "pt",
+        6.74
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         35.9
+        ],
+        [
+         "Amis & famille",
+         32.6
+        ],
+        [
+         "Mode",
+         30
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         35.9
+        ],
+        [
+         "Friends & family",
+         32.6
+        ],
+        [
+         "Fashion",
+         30
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 40.7,
+      "male": 59.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        19.8
+       ],
+       [
+        "BR",
+        5.22
+       ],
+       [
+        "IT",
+        4.94
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        52.7
+       ],
+       [
+        "es",
+        17.6
+       ],
+       [
+        "pt",
+        6.19
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         35.7
+        ],
+        [
+         "Sport & fitness",
+         35.5
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         35.7
+        ],
+        [
+         "Sport & fitness",
+         35.5
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 58,
+      "male": 42,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        55.7
+       ],
+       [
+        "PH",
+        3.82
+       ],
+       [
+        "GB",
+        3.68
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        78.7
+       ],
+       [
+        "es",
+        8.89
+       ],
+       [
+        "fr",
+        2.46
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wizkhalifa",
+   "handle": "@wizkhalifa",
+   "instagram": "https://www.instagram.com/wizkhalifa/",
+   "photo": "",
+   "name": "Wiz Khalifa",
+   "country": "US",
+   "verified": true,
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 40200000,
+     "engagement": 0.48
+    },
+    {
+     "id": "tiktok",
+     "followers": 7800000,
+     "engagement": 0,
+     "handle": "@wizkhalifa",
+     "url": "https://www.tiktok.com/@wizkhalifa"
+    }
+   ],
+   "engagement": 0.48,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Hip-hop",
+     "Lifestyle"
+    ],
+    "en": [
+     "Music",
+     "Hip-hop",
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 77.2,
+     "followers": {
+      "female": 32.8,
+      "male": 67.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        32.5
+       ],
+       [
+        "BR",
+        7.23
+       ],
+       [
+        "IN",
+        5.83
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        63.1
+       ],
+       [
+        "es",
+        11.9
+       ],
+       [
+        "pt",
+        7.35
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         35.7
+        ],
+        [
+         "Amis & famille",
+         31.5
+        ],
+        [
+         "Mode",
+         28.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         35.7
+        ],
+        [
+         "Friends & family",
+         31.5
+        ],
+        [
+         "Fashion",
+         28.8
+        ]
+       ]
+      }
+     },
+     "engaged": {
+      "female": 22.6,
+      "male": 77.4,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        24.1
+       ],
+       [
+        "IN",
+        16.6
+       ],
+       [
+        "ID",
+        5.65
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        60.5
+       ],
+       [
+        "es",
+        13.1
+       ],
+       [
+        "pt",
+        5.84
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         38.5
+        ],
+        [
+         "Mode",
+         33.8
+        ],
+        [
+         "Amis & famille",
+         31.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         38.5
+        ],
+        [
+         "Fashion",
+         33.8
+        ],
+        [
+         "Friends & family",
+         31.8
+        ]
+       ]
+      }
+     }
+    },
+    "tiktok": {
+     "followers": {
+      "female": 39.1,
+      "male": 60.9,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        53.1
+       ],
+       [
+        "PH",
+        4.85
+       ],
+       [
+        "NG",
+        2.77
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        76.8
+       ],
+       [
+        "fr",
+        7.1
+       ],
+       [
+        "es",
+        4.81
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sorayabelhadi",
+   "handle": "@sorayabelhadi",
+   "instagram": "https://www.instagram.com/sorayabelhadi/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 196000,
+     "engagement": 0.13
+    }
+   ],
+   "engagement": 0.13,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 42.7,
+      "male": 57.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "BR",
+        12.6
+       ],
+       [
+        "FR",
+        10.5
+       ],
+       [
+        "IN",
+        9.27
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        37.3
+       ],
+       [
+        "pt",
+        14.2
+       ],
+       [
+        "es",
+        11.1
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         29.8
+        ],
+        [
+         "Sport & fitness",
+         26.7
+        ],
+        [
+         "Amis & famille",
+         23.7
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         29.8
+        ],
+        [
+         "Sport & fitness",
+         26.7
+        ],
+        [
+         "Friends & family",
+         23.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "tiiboprs",
+   "handle": "@tiiboprs",
+   "instagram": "https://www.instagram.com/tiiboprs/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "Thibaut",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 66300,
+     "engagement": 2.26
+    }
+   ],
+   "engagement": 2.26,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 80.7,
+     "followers": {
+      "female": 38,
+      "male": 62,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "FR",
+        36.4
+       ],
+       [
+        "BR",
+        11.2
+       ],
+       [
+        "US",
+        8.15
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        39.2
+       ],
+       [
+        "en",
+        21.6
+       ],
+       [
+        "es",
+        19.3
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         41.9
+        ],
+        [
+         "Sport & fitness",
+         29.8
+        ],
+        [
+         "Vêtements de sport",
+         27.5
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         41.9
+        ],
+        [
+         "Sport & fitness",
+         29.8
+        ],
+        [
+         "Activewear",
+         27.5
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "jimmylabeeu",
+   "handle": "@jimmylabeeu",
+   "instagram": "https://www.instagram.com/jimmylabeeu/",
+   "country": "BE",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "Jimmy Labeeu",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1300000,
+     "engagement": 1.01
+    },
+    {
+     "id": "tiktok",
+     "followers": 379000,
+     "engagement": 0.74,
+     "handle": "@labeeujim",
+     "url": "https://www.tiktok.com/@labeeujim"
+    }
+   ],
+   "engagement": 1.01,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Humour"
+    ],
+    "en": [
+     "Comedy"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 81.3,
+     "followers": {
+      "female": 45,
+      "male": 55,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "FR",
+        74.1
+       ],
+       [
+        "BE",
+        7.38
+       ],
+       [
+        "CH",
+        1.99
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        89
+       ],
+       [
+        "en",
+        8.52
+       ],
+       [
+        "ar",
+        0.49
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         39
+        ],
+        [
+         "Amis & famille",
+         32.9
+        ],
+        [
+         "Photo & vidéo",
+         27.8
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         39
+        ],
+        [
+         "Friends & family",
+         32.9
+        ],
+        [
+         "Camera & photography",
+         27.8
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "niro_compteofficiel",
+   "handle": "@niro_compteofficiel",
+   "instagram": "https://www.instagram.com/niro_compteofficiel/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "Niro",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 829000,
+     "engagement": 1.33
+    },
+    {
+     "id": "tiktok",
+     "followers": 168000,
+     "engagement": 32,
+     "handle": "@niro_compteofficiel",
+     "url": "https://www.tiktok.com/@niro_compteofficiel"
+    }
+   ],
+   "engagement": 1.33,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Musique",
+     "Rap"
+    ],
+    "en": [
+     "Music",
+     "Rap"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 75.7,
+     "followers": {
+      "female": 25.4,
+      "male": 74.6,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "FR",
+        54.6
+       ],
+       [
+        "DZ",
+        6.63
+       ],
+       [
+        "MA",
+        6.19
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        87.4
+       ],
+       [
+        "en",
+        7.48
+       ],
+       [
+        "ar",
+        2.22
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         37.9
+        ],
+        [
+         "Mode",
+         30.3
+        ],
+        [
+         "Musique",
+         26.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         37.9
+        ],
+        [
+         "Fashion",
+         30.3
+        ],
+        [
+         "Music",
+         26.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "lamaisondejustine__",
+   "handle": "@lamaisondejustine__",
+   "instagram": "https://www.instagram.com/lamaisondejustine__/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 198000,
+     "engagement": 3.51
+    },
+    {
+     "id": "tiktok",
+     "followers": 206000,
+     "engagement": 6.72,
+     "handle": "@lamaisondejustine_",
+     "url": "https://www.tiktok.com/@lamaisondejustine_"
+    }
+   ],
+   "engagement": 3.51,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Lifestyle",
+     "Mode",
+     "Beauté"
+    ],
+    "en": [
+     "Lifestyle",
+     "Fashion",
+     "Beauty"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 74,
+     "followers": {
+      "female": 92.3,
+      "male": 7.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "FR",
+        78.1
+       ],
+       [
+        "BE",
+        4.17
+       ],
+       [
+        "MA",
+        2.01
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        92
+       ],
+       [
+        "en",
+        4.98
+       ],
+       [
+        "pt",
+        0.73
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Amis & famille",
+         41.7
+        ],
+        [
+         "Mode",
+         41.1
+        ],
+        [
+         "Beauté",
+         40
+        ]
+       ],
+       "en": [
+        [
+         "Friends & family",
+         41.7
+        ],
+        [
+         "Fashion",
+         41.1
+        ],
+        [
+         "Beauty",
+         40
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "rusty-ms",
+   "handle": "@rusty.ms",
+   "instagram": "https://www.instagram.com/rusty.ms/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "Lucas Yao",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 174000,
+     "engagement": 1.77
+    },
+    {
+     "id": "tiktok",
+     "followers": 1200000,
+     "engagement": 5.39,
+     "handle": "@rusty.ms",
+     "url": "https://www.tiktok.com/@rusty.ms"
+    }
+   ],
+   "engagement": 1.77,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Lifestyle"
+    ],
+    "en": [
+     "Lifestyle"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 76.6,
+     "followers": {
+      "female": 29.6,
+      "male": 33.3,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "FR",
+        39.4
+       ],
+       [
+        "SN",
+        9.02
+       ],
+       [
+        "CI",
+        8.53
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "eddyflowoff",
+   "handle": "@eddyflowoff",
+   "instagram": "https://www.instagram.com/eddyflowoff/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "Eddy Ben Youssef",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1300000,
+     "engagement": 0
+    },
+    {
+     "id": "tiktok",
+     "followers": 499000,
+     "engagement": 4.38,
+     "handle": "@eddyflowoff",
+     "url": "https://www.tiktok.com/@eddyflowoff"
+    }
+   ],
+   "engagement": 0,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Mode"
+    ],
+    "en": [
+     "Fashion"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 75.9,
+     "followers": {
+      "female": 77.6,
+      "male": 22.4,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "FR",
+        67.7
+       ],
+       [
+        "BE",
+        3.75
+       ],
+       [
+        "MA",
+        3.21
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        85.1
+       ],
+       [
+        "en",
+        8.97
+       ],
+       [
+        "ar",
+        2
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Amis & famille",
+         41
+        ],
+        [
+         "Mode",
+         34.1
+        ],
+        [
+         "Jouets & enfants",
+         32.2
+        ]
+       ],
+       "en": [
+        [
+         "Friends & family",
+         41
+        ],
+        [
+         "Fashion",
+         34.1
+        ],
+        [
+         "Toys & children",
+         32.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "sasabylopez",
+   "handle": "@sasabylopez",
+   "instagram": "https://www.instagram.com/sasabylopez/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 1740000,
+     "engagement": 0.9
+    },
+    {
+     "id": "tiktok",
+     "followers": 718000,
+     "engagement": 0.85,
+     "handle": "@sasabylopez",
+     "url": "https://www.tiktok.com/@sasabylopez"
+    }
+   ],
+   "engagement": 0.9,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Lifestyle",
+     "Mode",
+     "Voyage"
+    ],
+    "en": [
+     "Lifestyle",
+     "Fashion",
+     "Travel"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 79.8,
+     "followers": {
+      "female": 95.1,
+      "male": 4.9,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "FR",
+        16
+       ],
+       [
+        "US",
+        12.3
+       ],
+       [
+        "IT",
+        8.35
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        29.1
+       ],
+       [
+        "fr",
+        20.2
+       ],
+       [
+        "es",
+        15.3
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Amis & famille",
+         52.5
+        ],
+        [
+         "Mode",
+         52
+        ],
+        [
+         "Voyage",
+         45.7
+        ]
+       ],
+       "en": [
+        [
+         "Friends & family",
+         52.5
+        ],
+        [
+         "Fashion",
+         52
+        ],
+        [
+         "Travel",
+         45.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "blabladepheebs",
+   "handle": "@blabladepheebs",
+   "instagram": "https://www.instagram.com/blabladepheebs/",
+   "country": "FR",
+   "sectors": [
+    "ecommerce",
+    "hospitality"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 131000,
+     "engagement": 13.1
+    },
+    {
+     "id": "tiktok",
+     "followers": 309000,
+     "engagement": 9.8,
+     "handle": "@blabladepheebs",
+     "url": "https://www.tiktok.com/@blabladepheebs"
+    }
+   ],
+   "engagement": 13.1,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [
+     "Humour"
+    ],
+    "en": [
+     "Comedy"
+    ]
+   },
+   "audience": {
+    "instagram": {
+     "credibility": 84.2,
+     "followers": {
+      "female": 65.2,
+      "male": 34.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "FR",
+        79.6
+       ],
+       [
+        "BE",
+        3.16
+       ],
+       [
+        "CA",
+        2.48
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        87.8
+       ],
+       [
+        "en",
+        10
+       ],
+       [
+        "es",
+        0.6
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         40.1
+        ],
+        [
+         "Restaurants & food",
+         39.2
+        ],
+        [
+         "Photo & vidéo",
+         38.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         40.1
+        ],
+        [
+         "Restaurants & food",
+         39.2
+        ],
+        [
+         "Camera & photography",
+         38.9
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "reedinthestreet",
+   "handle": "@reedinthestreet",
+   "instagram": "https://www.instagram.com/reedinthestreet/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Reed",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 759000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 26.8,
+      "male": 73.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        57.5
+       ],
+       [
+        "US",
+        31.3
+       ],
+       [
+        "GB",
+        1.18
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97
+       ],
+       [
+        "fr",
+        1.05
+       ],
+       [
+        "es",
+        0.5
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Musique",
+         52
+        ],
+        [
+         "Sport & fitness",
+         34.5
+        ],
+        [
+         "Mode",
+         33.2
+        ]
+       ],
+       "en": [
+        [
+         "Music",
+         52
+        ],
+        [
+         "Sport & fitness",
+         34.5
+        ],
+        [
+         "Fashion",
+         33.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "yawwdie",
+   "handle": "@yawwdie",
+   "instagram": "https://www.instagram.com/yawwdie/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Yawdie",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 89000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 68.3,
+      "male": 31.7,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        35.4
+       ],
+       [
+        "US",
+        35.1
+       ],
+       [
+        "JM",
+        14
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        91.2
+       ],
+       [
+        "fr",
+        1.87
+       ],
+       [
+        "pt",
+        1.42
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         42.1
+        ],
+        [
+         "Sport & fitness",
+         36.9
+        ],
+        [
+         "Amis & famille",
+         30.2
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         42.1
+        ],
+        [
+         "Sport & fitness",
+         36.9
+        ],
+        [
+         "Friends & family",
+         30.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "mattpuzhitsky",
+   "handle": "@mattpuzhitsky",
+   "instagram": "https://www.instagram.com/mattpuzhitsky/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Matthew Puzhitsky",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 291000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 63.7,
+      "male": 36.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        67.3
+       ],
+       [
+        "US",
+        13.7
+       ],
+       [
+        "GB",
+        2.02
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        91.7
+       ],
+       [
+        "fr",
+        1.86
+       ],
+       [
+        "es",
+        1.57
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         47.8
+        ],
+        [
+         "Mode",
+         31
+        ],
+        [
+         "Photo & vidéo",
+         28.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         47.8
+        ],
+        [
+         "Fashion",
+         31
+        ],
+        [
+         "Camera & photography",
+         28.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "itsdalesy",
+   "handle": "@itsdalesy",
+   "instagram": "https://www.instagram.com/itsdalesy/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 192000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 26.1,
+      "male": 73.9,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "CA",
+        52.5
+       ],
+       [
+        "US",
+        27.5
+       ],
+       [
+        "IN",
+        2.41
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        88.8
+       ],
+       [
+        "ar",
+        3.12
+       ],
+       [
+        "es",
+        1.26
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         41.1
+        ],
+        [
+         "Automobile",
+         18.3
+        ],
+        [
+         "Mode",
+         17.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         41.1
+        ],
+        [
+         "Vehicles",
+         18.3
+        ],
+        [
+         "Fashion",
+         17.3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "mrlewinn",
+   "handle": "@mrlewinn",
+   "instagram": "https://www.instagram.com/mrlewinn/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Mr Lewin",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 153000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 61.4,
+      "male": 38.6,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        60
+       ],
+       [
+        "US",
+        20.3
+       ],
+       [
+        "GB",
+        1.61
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        95.1
+       ],
+       [
+        "fr",
+        1.1
+       ],
+       [
+        "es",
+        1.1
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         45.3
+        ],
+        [
+         "Mode",
+         39.9
+        ],
+        [
+         "Amis & famille",
+         35.7
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         45.3
+        ],
+        [
+         "Fashion",
+         39.9
+        ],
+        [
+         "Friends & family",
+         35.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "marcelloeats",
+   "handle": "@marcelloeats",
+   "instagram": "https://www.instagram.com/marcelloeats/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Marcelloeats",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 142000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 56.9,
+      "male": 43.1,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        55.4
+       ],
+       [
+        "US",
+        16.8
+       ],
+       [
+        "IN",
+        4.61
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        85.3
+       ],
+       [
+        "es",
+        3.04
+       ],
+       [
+        "pt",
+        2.45
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Restaurants & food",
+         77.5
+        ],
+        [
+         "Sport & fitness",
+         44.8
+        ],
+        [
+         "Vie saine",
+         41.7
+        ]
+       ],
+       "en": [
+        [
+         "Restaurants & food",
+         77.5
+        ],
+        [
+         "Sport & fitness",
+         44.8
+        ],
+        [
+         "Healthy lifestyle",
+         41.7
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "alexdewittcomedy",
+   "handle": "@alexdewittcomedy",
+   "instagram": "https://www.instagram.com/alexdewittcomedy/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Alex DeWitt",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 159000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 14.2,
+      "male": 85.8,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "US",
+        69.3
+       ],
+       [
+        "CA",
+        19.6
+       ],
+       [
+        "GB",
+        1.84
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.7
+       ],
+       [
+        "es",
+        0.46
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         52.2
+        ],
+        [
+         "TV & cinéma",
+         42.6
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         52.2
+        ],
+        [
+         "TV & film",
+         42.6
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "melkylaf",
+   "handle": "@melkylaf",
+   "instagram": "https://www.instagram.com/melkylaf/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "MelkyLaf",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 132000
+    },
+    {
+     "id": "twitch",
+     "followers": 1500,
+     "handle": "melkylaf",
+     "url": "https://www.twitch.tv/melkylaf"
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 22.2,
+      "male": 77.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "CA",
+        35.5
+       ],
+       [
+        "HT",
+        24.2
+       ],
+       [
+        "FR",
+        16.1
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        59.8
+       ],
+       [
+        "en",
+        36.1
+       ],
+       [
+        "es",
+        1.73
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         31.8
+        ],
+        [
+         "Mode",
+         28.5
+        ],
+        [
+         "Musique",
+         24.5
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         31.8
+        ],
+        [
+         "Fashion",
+         28.5
+        ],
+        [
+         "Music",
+         24.5
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "noteriknagy",
+   "handle": "@noteriknagy",
+   "instagram": "https://www.instagram.com/noteriknagy/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 106000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 43.2,
+      "male": 56.8,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        59.8
+       ],
+       [
+        "CA",
+        28.7
+       ],
+       [
+        "AU",
+        2.74
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.7
+       ],
+       [
+        "fr",
+        0.62
+       ],
+       [
+        "es",
+        0.32
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         52.9
+        ],
+        [
+         "Amis & famille",
+         33.2
+        ],
+        [
+         "Restaurants & food",
+         29.3
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         52.9
+        ],
+        [
+         "Friends & family",
+         33.2
+        ],
+        [
+         "Restaurants & food",
+         29.3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "brandon6walczak",
+   "handle": "@brandon6walczak",
+   "instagram": "https://www.instagram.com/brandon6walczak/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Brandon Walczak",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 99000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 37.9,
+      "male": 62.1,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        67.3
+       ],
+       [
+        "US",
+        21.4
+       ],
+       [
+        "GB",
+        1.12
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.2
+       ],
+       [
+        "es",
+        0.63
+       ],
+       [
+        "ar",
+        0.45
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         50.5
+        ],
+        [
+         "Amis & famille",
+         42.1
+        ],
+        [
+         "Restaurants & food",
+         35
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         50.5
+        ],
+        [
+         "Friends & family",
+         42.1
+        ],
+        [
+         "Restaurants & food",
+         35
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "cashboyreg",
+   "handle": "@cashboyreg",
+   "instagram": "https://www.instagram.com/cashboyreg/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Cash Boy Reg",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 91000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 55.6,
+      "male": 44.4,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        56.7
+       ],
+       [
+        "FR",
+        18.6
+       ],
+       [
+        "US",
+        11.3
+       ]
+      ],
+      "languages": [
+       [
+        "fr",
+        50.3
+       ],
+       [
+        "en",
+        48.2
+       ],
+       [
+        "es",
+        0.75
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         49.1
+        ],
+        [
+         "Amis & famille",
+         42.7
+        ],
+        [
+         "Mode",
+         39.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         49.1
+        ],
+        [
+         "Friends & family",
+         42.7
+        ],
+        [
+         "Fashion",
+         39.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "torontoclippers",
+   "handle": "@torontoclippers",
+   "instagram": "https://www.instagram.com/torontoclippers/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 58000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   }
+  },
+  {
+   "id": "bucks-been-ballin",
+   "handle": "@bucks.been.ballin",
+   "instagram": "https://www.instagram.com/bucks.been.ballin/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Bucks",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 52000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 15.8,
+      "male": 84.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        75.6
+       ],
+       [
+        "US",
+        14.9
+       ],
+       [
+        "JM",
+        1
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        99
+       ],
+       [
+        "fr",
+        0.2
+       ],
+       [
+        "es",
+        0.17
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         40.1
+        ],
+        [
+         "Musique",
+         30.9
+        ],
+        [
+         "Mode",
+         28.9
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         40.1
+        ],
+        [
+         "Music",
+         30.9
+        ],
+        [
+         "Fashion",
+         28.9
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "theofficialplushh",
+   "handle": "@theofficialplushh",
+   "instagram": "https://www.instagram.com/theofficialplushh/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Plushh",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 35000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 40,
+      "male": 60,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        69.1
+       ],
+       [
+        "US",
+        18.9
+       ],
+       [
+        "GB",
+        1.45
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        95
+       ],
+       [
+        "es",
+        1.23
+       ],
+       [
+        "fr",
+        0.96
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         35.8
+        ],
+        [
+         "Sport & fitness",
+         34.7
+        ],
+        [
+         "Musique",
+         30.4
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         35.8
+        ],
+        [
+         "Sport & fitness",
+         34.7
+        ],
+        [
+         "Music",
+         30.4
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "lebraunsmith",
+   "handle": "@lebraunsmith",
+   "instagram": "https://www.instagram.com/lebraunsmith/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "LéBraun Smith",
+   "verified": true,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 43000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 62.6,
+      "male": 37.4,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "CA",
+        62.7
+       ],
+       [
+        "US",
+        24.1
+       ],
+       [
+        "GB",
+        0.93
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.5
+       ],
+       [
+        "fr",
+        0.63
+       ],
+       [
+        "es",
+        0.47
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         39.4
+        ],
+        [
+         "Sport & fitness",
+         28.8
+        ],
+        [
+         "Musique",
+         25.8
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         39.4
+        ],
+        [
+         "Sport & fitness",
+         28.8
+        ],
+        [
+         "Music",
+         25.8
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "demdawg_",
+   "handle": "@demdawg_",
+   "instagram": "https://www.instagram.com/demdawg_/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Dem Dawg",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 33000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 50.6,
+      "male": 49.4,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        74.2
+       ],
+       [
+        "US",
+        14.5
+       ],
+       [
+        "JM",
+        2.34
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        98.4
+       ],
+       [
+        "fr",
+        0.46
+       ],
+       [
+        "es",
+        0.26
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Mode",
+         37.7
+        ],
+        [
+         "Musique",
+         34.7
+        ],
+        [
+         "Sport & fitness",
+         29.9
+        ]
+       ],
+       "en": [
+        [
+         "Fashion",
+         37.7
+        ],
+        [
+         "Music",
+         34.7
+        ],
+        [
+         "Sport & fitness",
+         29.9
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "ethanmayz",
+   "handle": "@ethanmayz",
+   "instagram": "https://www.instagram.com/ethanmayz/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Ethan Mayz",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 24000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   }
+  },
+  {
+   "id": "amanlikejoseph",
+   "handle": "@amanlikejoseph",
+   "instagram": "https://www.instagram.com/amanlikejoseph/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "A Man Like Joseph",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 24000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 36.8,
+      "male": 63.2,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        66.8
+       ],
+       [
+        "US",
+        23.4
+       ],
+       [
+        "GB",
+        1.27
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        98.3
+       ],
+       [
+        "fr",
+        0.45
+       ],
+       [
+        "es",
+        0.28
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         34.9
+        ],
+        [
+         "Mode",
+         34.5
+        ],
+        [
+         "Musique",
+         32.5
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         34.9
+        ],
+        [
+         "Fashion",
+         34.5
+        ],
+        [
+         "Music",
+         32.5
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "sirgime",
+   "handle": "@sirgime",
+   "instagram": "https://www.instagram.com/sirgime/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Agim Gashi",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 23500
+    },
+    {
+     "id": "twitch",
+     "followers": 85000,
+     "handle": "sirgime",
+     "url": "https://www.twitch.tv/sirgime"
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 47.1,
+      "male": 52.9,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        80
+       ],
+       [
+        "US",
+        10.7
+       ],
+       [
+        "DE",
+        0.97
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        97.2
+       ],
+       [
+        "es",
+        0.62
+       ],
+       [
+        "sq",
+        0.46
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         36.1
+        ],
+        [
+         "Mode",
+         30.2
+        ],
+        [
+         "Amis & famille",
+         22.4
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         36.1
+        ],
+        [
+         "Fashion",
+         30.2
+        ],
+        [
+         "Friends & family",
+         22.4
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "jenneatseverything",
+   "handle": "@jenneatseverything",
+   "instagram": "https://www.instagram.com/jenneatseverything/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 16700
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 55.7,
+      "male": 44.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        47.3
+       ],
+       [
+        "US",
+        16.4
+       ],
+       [
+        "JP",
+        9.13
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        72.4
+       ],
+       [
+        "ja",
+        11.2
+       ],
+       [
+        "ko",
+        6.64
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Restaurants & food",
+         79.1
+        ],
+        [
+         "Boissons",
+         38.6
+        ],
+        [
+         "Vie saine",
+         38
+        ]
+       ],
+       "en": [
+        [
+         "Restaurants & food",
+         79.1
+        ],
+        [
+         "Drinks",
+         38.6
+        ],
+        [
+         "Healthy lifestyle",
+         38
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "cringekev",
+   "handle": "@cringekev",
+   "instagram": "https://www.instagram.com/cringekev/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "CringeKev",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 15000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 28.7,
+      "male": 71.3,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        52
+       ],
+       [
+        "US",
+        38.1
+       ],
+       [
+        "GB",
+        2.39
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        98
+       ],
+       [
+        "es",
+        0.62
+       ],
+       [
+        "pt",
+        0.42
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         58.2
+        ],
+        [
+         "Amis & famille",
+         30.6
+        ],
+        [
+         "Restaurants & food",
+         28.2
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         58.2
+        ],
+        [
+         "Friends & family",
+         30.6
+        ],
+        [
+         "Restaurants & food",
+         28.2
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "sterlingsjokes",
+   "handle": "@sterlingsjokes",
+   "instagram": "https://www.instagram.com/sterlingsjokes/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 16000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 47,
+      "male": 53,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        76.9
+       ],
+       [
+        "US",
+        15.3
+       ],
+       [
+        "NG",
+        1.24
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        98.5
+       ],
+       [
+        "fr",
+        0.34
+       ],
+       [
+        "ru",
+        0.34
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         65.4
+        ],
+        [
+         "Amis & famille",
+         49.9
+        ],
+        [
+         "Musique",
+         46.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         65.4
+        ],
+        [
+         "Friends & family",
+         49.9
+        ],
+        [
+         "Music",
+         46.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "cribazz",
+   "handle": "@cribazz",
+   "instagram": "https://www.instagram.com/cribazz/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 9000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 20.4,
+      "male": 79.6,
+      "agePeak": "18-24",
+      "countries": [
+       [
+        "US",
+        42.8
+       ],
+       [
+        "CA",
+        35.1
+       ],
+       [
+        "MA",
+        8.41
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        95.4
+       ],
+       [
+        "ar",
+        1.54
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Sport & fitness",
+         36.9
+        ],
+        [
+         "Musique",
+         30.1
+        ]
+       ],
+       "en": [
+        [
+         "Sport & fitness",
+         36.9
+        ],
+        [
+         "Music",
+         30.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "rachelhaneats",
+   "handle": "@rachelhaneats",
+   "instagram": "https://www.instagram.com/rachelhaneats/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 37000
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "en"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   },
+   "audience": {
+    "instagram": {
+     "followers": {
+      "female": 68,
+      "male": 32,
+      "agePeak": "25-34",
+      "countries": [
+       [
+        "CA",
+        68.5
+       ],
+       [
+        "US",
+        15.7
+       ],
+       [
+        "IN",
+        2.26
+       ]
+      ],
+      "languages": [
+       [
+        "en",
+        93.8
+       ],
+       [
+        "es",
+        1.13
+       ],
+       [
+        "zh",
+        0.96
+       ]
+      ],
+      "interests": {
+       "fr": [
+        [
+         "Restaurants & food",
+         72.8
+        ],
+        [
+         "Sport & fitness",
+         44.4
+        ],
+        [
+         "Boissons",
+         38.8
+        ]
+       ],
+       "en": [
+        [
+         "Restaurants & food",
+         72.8
+        ],
+        [
+         "Sport & fitness",
+         44.4
+        ],
+        [
+         "Drinks",
+         38.8
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "papimelv",
+   "handle": "@papimelv",
+   "instagram": "https://www.instagram.com/papimelv/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Papimelv",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 52700
+    },
+    {
+     "id": "twitch",
+     "followers": 26000,
+     "handle": "papimelv",
+     "url": "https://www.twitch.tv/papimelv"
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   }
+  },
+  {
+   "id": "dyna__plus",
+   "handle": "@dyna__plus",
+   "instagram": "https://www.instagram.com/dyna__plus/",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "instagram",
+     "followers": 8500
+    },
+    {
+     "id": "twitch",
+     "followers": 2600,
+     "handle": "dyna_plus",
+     "url": "https://www.twitch.tv/dyna_plus"
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   }
+  },
+  {
+   "id": "twenty2thefrenchkid",
+   "handle": "@twenty2thefrenchkid",
+   "instagram": "",
+   "country": "CA",
+   "sectors": [
+    "ecommerce",
+    "hospitality",
+    "crypto-fintech"
+   ],
+   "photo": "",
+   "name": "Twenty2TheFrenchKid",
+   "verified": false,
+   "platforms": [
+    {
+     "id": "twitch",
+     "followers": 4300,
+     "handle": "twenty2thefrenchkid",
+     "url": "https://www.twitch.tv/twenty2thefrenchkid"
+    }
+   ],
+   "engagement": null,
+   "languages": [
+    "fr"
+   ],
+   "categories": {
+    "fr": [],
+    "en": []
+   }
+  }
+ ]
+}

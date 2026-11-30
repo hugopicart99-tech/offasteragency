@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Espace privé — Aster</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/aster.css">
+<style>
+body{background:var(--ivory)}
+.pv-top{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;border-bottom:1px solid var(--rule)}
+.pv-top .logo{font-size:17px}
+.pv-tag{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.pv-login{max-width:420px;margin:12vh auto 0;display:grid;gap:18px}
+.pv-login h1{font:400 clamp(2.4rem,5vw,3.6rem)/1 var(--serif);letter-spacing:-.03em}
+.pv-field{display:grid;gap:6px}
+.pv-field label,.pv-lab{font:500 11.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.pv-field input,.pv-field select,.pv-field textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:0;min-height:44px;box-sizing:border-box;width:100%}
+.pv-err{color:#9b2c1f;font-size:14px;min-height:1.4em}
+.pv-app{display:grid;grid-template-columns:minmax(220px,260px) minmax(0,1fr);gap:32px;padding:28px 0 200px}
+@media(max-width:900px){.pv-app{grid-template-columns:1fr}}
+.pv-filters{display:grid;gap:14px;align-content:start;position:sticky;top:16px}
+.pv-chk{display:flex;gap:10px;align-items:center;font-size:14px;min-height:32px}
+.pv-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.pv-head h2{font:400 clamp(1.8rem,3vw,2.4rem)/1.05 var(--serif);letter-spacing:-.02em}
+.pv-actions{display:flex;gap:8px;flex-wrap:wrap}
+.pv-sbtn{font:500 13px var(--sans);min-height:40px;padding:0 14px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.pv-sbtn:hover{background:var(--ink);color:var(--ivory)}
+.pv-tbl-w{overflow-x:auto;border-top:1px solid var(--ink)}
+table.pv{width:100%;border-collapse:collapse;font-size:14px;min-width:960px}
+table.pv th{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);white-space:nowrap}
+table.pv td{padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}
+table.pv tr.is-sel td{background:#E6E0D3}
+table.pv .num{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+.pv-who{display:flex;align-items:center;gap:12px}
+.av{flex:none;width:40px;height:40px;border-radius:50%;overflow:hidden;background:#D9D2C4;display:grid;place-items:center;font:500 13px var(--mono);color:var(--ink-2)}
+.av img{width:100%;height:100%;object-fit:cover}
+.pv-nm{font:400 1.12rem/1.15 var(--serif)}
+.pv-hd{font:500 12px var(--mono);color:var(--ink-2)}
+.pv-hd a{color:inherit}
+.pv-pill{display:inline-block;font:500 10.5px var(--mono);letter-spacing:.04em;padding:3px 7px;border:1px solid var(--rule);white-space:nowrap}
+.pv-pill--oui{background:#16140F;color:#F4F0E7;border-color:#16140F}
+.pv-pill--non{color:#9b2c1f;border-color:#9b2c1f}
+.pv-pill--ed{background:#E7DCC6;border-color:#E7DCC6}
+.pv-note{font-size:12.5px;color:var(--ink-2);max-width:24em}
+.pv-note details summary{cursor:pointer;color:var(--ink)}
+.pv-edit{font:500 12px var(--sans);min-height:36px;padding:0 12px;border:1px solid var(--line);background:none;cursor:pointer;white-space:nowrap}
+.pv-edit:hover{background:var(--ink);color:var(--ivory)}
+.pv-bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--ivory);z-index:50;padding:14px 0}
+.pv-bar-in{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end}
+.pv-bar .pv-field label{color:#C9C2B4}
+.pv-bar .pv-field input,.pv-bar .pv-field select{background:#221F18;color:var(--ivory);border-color:rgba(244,240,231,.3)}
+.pv-count{font:400 1.6rem/1 var(--serif);min-width:6.5em}
+.pv-count small{display:block;font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#C9C2B4;margin-top:6px}
+.pv-out{margin-top:12px;display:none;gap:8px;flex-wrap:wrap;align-items:center;width:100%}
+.pv-out input{flex:1;min-width:240px;font:12px var(--mono);padding:10px;background:#221F18;color:var(--ivory);border:1px solid rgba(244,240,231,.3);min-height:44px}
+.pv-out small{width:100%;font:12px var(--mono);color:#C9C2B4}
+.pv-hist{margin-top:40px}
+.pv-hist li{display:flex;gap:12px;flex-wrap:wrap;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px}
+dialog.ed{border:0;padding:0;width:min(860px,100vw);max-height:94vh;background:var(--ivory);color:var(--ink)}
+dialog.ed::backdrop{background:rgba(22,20,15,.55)}
+.ed-in{padding:28px;display:grid;gap:22px}
+.ed-hd{display:flex;align-items:center;gap:16px}
+.ed-hd h3{font:400 2rem/1.05 var(--serif);letter-spacing:-.02em}
+.ed-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.ed-sec{display:grid;gap:12px;border-top:1px solid var(--ink);padding-top:16px}
+.ed-sec h4{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.ed-photo{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ed-photo .av{width:88px;height:88px;font-size:20px}
+.ed-drop{flex:1;min-width:220px;border:1px dashed var(--line);padding:14px;font-size:13px;color:var(--ink-2);min-height:64px;display:grid;place-items:center;text-align:center;outline:none}
+.ed-drop:focus{border-color:var(--ink);color:var(--ink)}
+.ed-help{font-size:12.5px;color:var(--ink-2)}
+.ed-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--ivory);padding:14px 0 0;border-top:1px solid var(--rule)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="pv-top"><a class="logo" href="index.html" aria-label="Aster"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0C53 34 66 47 100 50 66 53 53 66 50 100 47 66 34 53 0 50 34 47 47 34 50 0Z"/></svg><span>ASTER</span></a><span class="pv-tag">Espace privé · propositions</span></header>
+
+<form class="pv-login" id="login" autocomplete="off">
+<h1>Espace <em>privé.</em></h1>
+<p class="body-l">Tout le réseau et le pipe, réservés à l’équipe Aster.</p>
+<div class="pv-field"><label for="pw">Mot de passe</label><input id="pw" type="password" required autocomplete="current-password"></div>
+<button class="btn" type="submit">Ouvrir</button>
+<p class="pv-err" id="err" role="alert"></p>
+</form>
+
+<div id="app" hidden>
+<div class="pv-app">
+<aside class="pv-filters" aria-label="Filtres">
+<div class="pv-field"><label for="f-q">Recherche</label><input id="f-q" type="search" placeholder="Nom, @, agence, note…"></div>
+<div class="pv-field"><label for="f-src">Source</label><select id="f-src"><option value="">Tout</option><option value="site">Réseau du site</option><option value="pipe">Pipe Hotel</option></select></div>
+<div class="pv-field"><label for="f-ctry">Pays</label><select id="f-ctry"><option value="">Tous</option></select></div>
+<div class="pv-field"><label for="f-pf">Plateforme</label><select id="f-pf"><option value="">Toutes</option><option value="instagram">Instagram</option><option value="tiktok">TikTok</option><option value="twitch">Twitch</option><option value="x">X</option></select></div>
+<div class="pv-field"><label for="f-min">Abonnés minimum</label><select id="f-min"><option value="0">Tous</option><option value="10000">10K+</option><option value="50000">50K+</option><option value="100000">100K+</option><option value="250000">250K+</option><option value="500000">500K+</option><option value="1000000">1M+</option></select></div>
+<div class="pv-field"><label for="f-sec">Secteur</label><select id="f-sec"><option value="">Tous</option><option value="ecommerce">E-commerce</option><option value="hospitality">Hôtellerie</option><option value="crypto-fintech">Crypto &amp; fintech</option></select></div>
+<div class="pv-field"><label for="f-st">Accord d’affichage</label><select id="f-st"><option value="">Tous</option><option value="Oui">Oui</option><option value="En attente">En attente</option><option value="Non demandé">Non demandé</option><option value="Non">Non</option><option value="site">Réseau du site</option></select></div>
+<label class="pv-chk"><input type="checkbox" id="f-stats"> Avec stats d’audience</label>
+<label class="pv-chk"><input type="checkbox" id="f-photo"> Avec photo</label>
+<label class="pv-chk"><input type="checkbox" id="f-unk"> Inclure abonnés inconnus</label>
+<div class="pv-field"><label for="f-sort">Tri</label><select id="f-sort"><option value="aud">Audience décroissante</option><option value="name">Nom</option></select></div>
+<div class="ed-sec" style="margin-top:8px"><h4>Mes modifications</h4><p class="ed-help" id="ed-count">—</p>
+<button class="pv-sbtn" type="button" id="exp">Exporter (sauvegarde)</button>
+<label class="pv-sbtn" style="display:inline-flex;align-items:center;justify-content:center;cursor:pointer">Importer un fichier<input type="file" id="imp" accept="application/json,.json" hidden></label>
+<p class="ed-help">Les photos et stats que vous ajoutez sont gardées dans ce navigateur. Exportez-les pour les sauvegarder ou les utiliser sur un autre ordinateur.</p></div>
+</aside>
+<section>
+<div class="pv-head"><h2 id="res-t">—</h2><div class="pv-actions"><button class="pv-sbtn" type="button" id="sel-all">Sélectionner les résultats</button><button class="pv-sbtn" type="button" id="sel-none">Vider la sélection</button><button class="pv-sbtn" type="button" id="logout">Fermer</button></div></div>
+<div class="pv-tbl-w"><table class="pv"><thead><tr><th scope="col"><span class="vh">Choisir</span></th><th scope="col">Talent</th><th scope="col">Pays</th><th scope="col">Instagram</th><th scope="col">TikTok</th><th scope="col">Autres</th><th scope="col">Total</th><th scope="col">Accord</th><th scope="col">Représentation</th><th scope="col">Tarifs &amp; notes</th><th scope="col"><span class="vh">Modifier</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="pv-hist"><h2 class="h3">Propositions récentes <span class="mono muted">(sur ce navigateur)</span></h2><ul id="hist"></ul></div>
+</section>
+</div>
+</div>
+</div>
+
+<dialog class="ed" id="ed" aria-labelledby="ed-t"><form class="ed-in" id="ed-f" method="dialog">
+<div class="ed-hd"><div class="av" id="ed-av"></div><div><h3 id="ed-t">—</h3><p class="pv-hd" id="ed-h">—</p></div></div>
+<div class="ed-sec"><h4>Photo de profil</h4>
+<div class="ed-photo"><div class="ed-drop" id="ed-drop" tabindex="0">Collez une image ici (Ctrl/Cmd + V) ou glissez-la</div>
+<label class="pv-sbtn" style="display:inline-flex;align-items:center;cursor:pointer">Choisir un fichier<input type="file" id="ed-file" accept="image/*" hidden></label>
+<button class="pv-sbtn" type="button" id="ed-rm">Retirer la photo</button></div>
+<p class="ed-help">Astuce : sur Instagram, faites une capture de la photo de profil puis collez-la ici. Elle est recadrée en rond automatiquement.</p></div>
+<div class="ed-sec"><h4>Profil</h4><div class="ed-grid">
+<div class="pv-field"><label for="e-name">Nom affiché</label><input id="e-name"></div>
+<div class="pv-field"><label for="e-ctry">Pays (code, ex. FR)</label><input id="e-ctry" maxlength="2"></div>
+<div class="pv-field"><label for="e-cat">Catégories (virgules)</label><input id="e-cat" placeholder="Lifestyle, Voyage"></div>
+</div></div>
+<div class="ed-sec"><h4>Abonnés &amp; engagement</h4><div class="ed-grid">
+<div class="pv-field"><label for="e-ig">Instagram</label><input id="e-ig" inputmode="decimal" placeholder="ex. 1,3M ou 250K"></div>
+<div class="pv-field"><label for="e-tt">TikTok</label><input id="e-tt" inputmode="decimal" placeholder="ex. 499K"></div>
+<div class="pv-field"><label for="e-tw">Twitch</label><input id="e-tw" inputmode="decimal"></div>
+<div class="pv-field"><label for="e-eng">Engagement Instagram (%)</label><input id="e-eng" inputmode="decimal"></div>
+</div></div>
+<div class="ed-sec"><h4>Stats d’audience (Instagram)</h4><div class="ed-grid">
+<div class="pv-field"><label for="e-cr">Crédibilité (%)</label><input id="e-cr" inputmode="decimal"></div>
+<div class="pv-field"><label for="e-fe">Femmes (%)</label><input id="e-fe" inputmode="decimal"></div>
+<div class="pv-field"><label for="e-ma">Hommes (%)</label><input id="e-ma" inputmode="decimal"></div>
+<div class="pv-field"><label for="e-ag">Âge principal</label><input id="e-ag" placeholder="18-24"></div>
+</div>
+<div class="pv-field"><label for="e-co">Pays (code:% , séparés par des virgules)</label><input id="e-co" placeholder="FR:74.1, BE:7.4, CH:2"></div>
+<div class="pv-field"><label for="e-la">Langues (code:%)</label><input id="e-la" placeholder="fr:89, en:8.5"></div>
+<div class="pv-field"><label for="e-in">Centres d’intérêt (libellé:%)</label><input id="e-in" placeholder="Sport & fitness:39, Mode:27.5"></div>
+</div>
+<div class="ed-foot"><button class="pv-sbtn" type="button" id="ed-reset">Annuler mes modifications sur ce talent</button><div class="pv-actions"><button class="pv-sbtn" type="button" id="ed-cancel">Fermer</button><button class="btn btn--sm" type="button" id="ed-save">Enregistrer</button></div></div>
+</form></dialog>
+
+<div class="pv-bar" id="bar" hidden><div class="wrap">
+<div class="pv-bar-in">
+<p class="pv-count" id="count">0 talent<small>sélectionnés</small></p>
+<div class="pv-field" style="flex:2 1 200px"><label for="p-name">Marque</label><input id="p-name" placeholder="Ex. Pizza Hut France"></div>
+<div class="pv-field" style="flex:3 1 240px"><label for="p-msg">Message (facultatif)</label><input id="p-msg" placeholder="Ex. Sélection pour le lancement printemps, Paris & Lyon"></div>
+<div class="pv-field" style="flex:1 1 150px"><label for="p-who">Votre nom</label><input id="p-who" placeholder="Hugo"></div>
+<div class="pv-field" style="flex:1 1 190px"><label for="p-mail">Votre e-mail</label><input id="p-mail" type="email" placeholder="contact@agencyaster.com"></div>
+<div class="pv-field" style="flex:0 1 110px"><label for="p-lang">Langue</label><select id="p-lang"><option value="fr">Français</option><option value="en">English</option></select></div>
+<label class="pv-chk" style="color:#F4F0E7"><input type="checkbox" id="p-rates"> Tarifs</label>
+<label class="pv-chk" style="color:#F4F0E7"><input type="checkbox" id="p-photos" checked> Photos</label>
+<button class="btn btn--light" type="button" id="gen">Générer le lien</button>
+</div>
+<div class="pv-out" id="out"><input id="out-url" readonly aria-label="Lien de la proposition"><button class="btn btn--sm btn--light" type="button" id="copy">Copier</button><a class="btn btn--sm btn--light" id="open" target="_blank" rel="noopener">Ouvrir</a><small id="out-info"></small></div>
+</div></div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const fmt = v => v == null ? '—' : new Intl.NumberFormat('fr-FR', { notation: 'compact', maximumFractionDigits: 1 }).format(v);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const dn = c => { try { return new Intl.DisplayNames(['fr'], { type: 'region' }).of(c); } catch (e) { return c; } };
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const aud = t => t.platforms.reduce((s, p) => s + (p.followers || 0), 0);
+  const known = t => t.platforms.some(p => p.followers != null);
+  const initials = t => ((t.name || t.handle.replace('@', '')).split(/[\s._]+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('') || '?').toUpperCase();
+  const avatar = t => t.photo ? `<span class="av"><img src="${esc(t.photo)}" alt=""></span>` : `<span class="av">${esc(initials(t))}</span>`;
+  let RAW = [], T = [], sel = new Set();
+
+  /* ---------- modifications locales ---------- */
+  const EK = 'aster.edits';
+  let E = {}; try { E = JSON.parse(localStorage.getItem(EK) || '{}'); } catch (e) {}
+  const saveE = () => { try { localStorage.setItem(EK, JSON.stringify(E)); } catch (e) { alert('Stockage du navigateur plein : exportez puis retirez quelques photos.'); } edCount(); };
+  const handleKey = t => (t.instagram ? t.instagram.replace(/\/+$/, '').split('/').pop() : t.handle.replace('@', '')).toLowerCase();
+  function merge(t0) {
+    const t = JSON.parse(JSON.stringify(t0)), e = E[t.id];
+    if (!e) return t;
+    if (e.photo) t.photo = e.photo;
+    if (e.name != null && e.name !== '') t.name = e.name;
+    if (e.country) t.country = e.country.toUpperCase();
+    if (e.cats) t.categories = { fr: e.cats, en: e.cats };
+    if (e.pf) for (const [id, f] of Object.entries(e.pf)) {
+      if (f == null) continue;
+      const p = t.platforms.find(x => x.id === id);
+      if (p) p.followers = f; else t.platforms.push({ id, followers: f });
+      t.platforms = t.platforms.filter(x => x.followers != null || x.id === 'instagram');
+    }
+    if (e.eng != null) { t.engagement = e.eng; const ig = t.platforms.find(x => x.id === 'instagram'); if (ig) ig.engagement = e.eng; }
+    if (e.aud) {
+      const a = e.aud; t.audience = t.audience || {}; const prev = t.audience.instagram || {};
+      t.audience.instagram = { credibility: a.cr ?? prev.credibility ?? null, followers: { female: a.f, male: a.m, agePeak: a.ag || '', countries: a.co || [], languages: a.la || [], interests: a.in && a.in.length ? { fr: a.in, en: a.in } : null } };
+    }
+    t._ed = true;
+    return t;
+  }
+  const rebuild = () => { T = RAW.map(merge); };
+  function edCount() { const n = Object.keys(E).length, p = Object.values(E).filter(e => e.photo).length; $('ed-count').textContent = n ? `${n} talent${n > 1 ? 's' : ''} modifié${n > 1 ? 's' : ''}, dont ${p} avec photo.` : 'Aucune modification pour l’instant.'; }
+
+  async function decrypt(pw) {
+    const e = await (await fetch('data/prive.enc.json?v=' + Date.now(), { cache: 'no-store' })).json();
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(e.salt), iterations: e.it, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(e.iv) }, key, b64(e.ct));
+    return JSON.parse(new TextDecoder().decode(pt));
+  }
+  $('login').addEventListener('submit', async ev => {
+    ev.preventDefault(); $('err').textContent = 'Ouverture…';
+    try { RAW = (await decrypt($('pw').value)).talents; $('pw').value = ''; start(); }
+    catch (e) { $('err').textContent = 'Mot de passe incorrect.'; }
+  });
+  $('logout').addEventListener('click', () => location.reload());
+
+  function start() {
+    rebuild();
+    $('login').hidden = true; $('app').hidden = false; $('bar').hidden = false;
+    [...new Set(T.map(t => t.country))].map(c => [c, dn(c)]).sort((a, b) => a[1].localeCompare(b[1], 'fr')).forEach(([c, n]) => $('f-ctry').insertAdjacentHTML('beforeend', `<option value="${c}">${esc(n)}</option>`));
+    ['f-q', 'f-src', 'f-ctry', 'f-pf', 'f-min', 'f-sec', 'f-st', 'f-stats', 'f-photo', 'f-unk', 'f-sort'].forEach(id => $(id).addEventListener('input', render));
+    try { const c = JSON.parse(localStorage.getItem('aster.contact') || '{}'); if (c.who) $('p-who').value = c.who; if (c.mail) $('p-mail').value = c.mail; } catch (e) {}
+    render(); hist(); edCount();
+  }
+  function list() {
+    const q = $('f-q').value.trim().toLowerCase(), src = $('f-src').value, c = $('f-ctry').value, pf = $('f-pf').value, min = +$('f-min').value, sec = $('f-sec').value, st = $('f-st').value;
+    let L = T.filter(t => {
+      const P = t.private || {};
+      if (q && !((t.name || '') + ' ' + t.handle + ' ' + (P.representation || '') + ' ' + (P.notes || '') + ' ' + (P.alt || '')).toLowerCase().includes(q)) return false;
+      if (src === 'site' && !P.source.includes('site')) return false;
+      if (src === 'pipe' && !P.source.includes('Pipe')) return false;
+      if (c && t.country !== c) return false;
+      if (pf && !t.platforms.some(p => p.id === pf)) return false;
+      if (sec && !t.sectors.includes(sec)) return false;
+      if (st === 'site' ? P.statut : st && P.statut !== st) return false;
+      if ($('f-stats').checked && !t.audience) return false;
+      if ($('f-photo').checked && !t.photo) return false;
+      if (min && aud(t) < min && !($('f-unk').checked && !known(t))) return false;
+      return true;
+    });
+    return $('f-sort').value === 'name' ? L.sort((a, b) => (a.name || a.handle).localeCompare(b.name || b.handle, 'fr')) : L.sort((a, b) => aud(b) - aud(a));
+  }
+  let cur = [];
+  function render() {
+    cur = list();
+    $('res-t').textContent = `${cur.length} talent${cur.length > 1 ? 's' : ''}`;
+    $('rows').innerHTML = cur.map(t => {
+      const P = t.private || {}, f = id => (t.platforms.find(p => p.id === id) || {}).followers;
+      const other = t.platforms.filter(p => !['instagram', 'tiktok'].includes(p.id) && p.followers).map(p => `${p.id === 'twitch' ? 'Twitch' : p.id.toUpperCase()} ${fmt(p.followers)}`).join(' · ');
+      const stt = P.statut ? `<span class="pv-pill${P.statut === 'Oui' ? ' pv-pill--oui' : P.statut === 'Non' ? ' pv-pill--non' : ''}">${esc(P.statut)}</span>` : '<span class="pv-pill">Site</span>';
+      const nt = (P.tarifs || P.notes) ? `<details><summary>${P.tarifs ? 'Tarifs' : ''}${P.tarifs && P.notes ? ' · ' : ''}${P.notes ? 'Notes' : ''}</summary>${P.tarifs ? `<p><b>Tarifs :</b> ${esc(P.tarifs)}</p>` : ''}${P.notes ? `<p>${esc(P.notes)}</p>` : ''}</details>` : '';
+      const on = sel.has(t.id);
+      return `<tr class="${on ? 'is-sel' : ''}"><td><input type="checkbox" data-id="${esc(t.id)}" ${on ? 'checked' : ''} aria-label="Choisir ${esc(t.name || t.handle)}"></td>
+        <td><div class="pv-who">${avatar(t)}<div><div class="pv-nm">${esc(t.name || t.handle)}${t.audience ? ' <span class="pv-pill" title="Stats d’audience disponibles">stats</span>' : ''}${t._ed ? ' <span class="pv-pill pv-pill--ed">modifié</span>' : ''}</div><div class="pv-hd">${t.instagram ? `<a href="${esc(t.instagram)}" target="_blank" rel="noopener">${esc(t.handle)}</a>` : esc(t.handle)}${P.alt ? ' / ' + esc(P.alt) : ''}</div></div></div></td>
+        <td>${esc(t.country)}</td><td class="num">${fmt(f('instagram'))}</td><td class="num">${fmt(f('tiktok'))}</td><td class="num">${esc(other) || '—'}</td>
+        <td class="num">${known(t) ? fmt(aud(t)) : '—'}</td>
+        <td>${stt}</td><td class="pv-note">${esc(P.representation) || '—'}</td><td class="pv-note">${nt || '—'}</td>
+        <td><button type="button" class="pv-edit" data-ed="${esc(t.id)}">Modifier</button></td></tr>`;
+    }).join('');
+    count();
+  }
+  $('rows').addEventListener('change', e => { const id = e.target.dataset.id; if (!id) return; e.target.checked ? sel.add(id) : sel.delete(id); e.target.closest('tr').classList.toggle('is-sel', e.target.checked); count(); });
+  $('rows').addEventListener('click', e => { const b = e.target.closest('[data-ed]'); if (b) openEd(b.dataset.ed); });
+  $('sel-all').addEventListener('click', () => { cur.forEach(t => sel.add(t.id)); render(); });
+  $('sel-none').addEventListener('click', () => { sel.clear(); render(); });
+  function count() { $('count').innerHTML = `${sel.size} talent${sel.size > 1 ? 's' : ''}<small>sélectionné${sel.size > 1 ? 's' : ''}</small>`; }
+
+  /* ---------- éditeur ---------- */
+  let edId = null, edPhoto;
+  const num = s => { s = String(s || '').trim().replace(/\s/g, '').replace(',', '.'); if (!s) return null; const m = s.match(/^([\d.]+)([kKmM]?)$/); if (!m) return null; return Math.round(parseFloat(m[1]) * (/k/i.test(m[2]) ? 1e3 : /m/i.test(m[2]) ? 1e6 : 1)); };
+  const pct = s => { s = String(s || '').trim().replace(',', '.').replace('%', ''); return s === '' || isNaN(+s) ? null : +s; };
+  const pairs = (s, code) => String(s || '').split(/[,;\n]/).map(x => x.trim()).filter(Boolean).map(x => { const i = x.lastIndexOf(':'); if (i < 1) return null; const k = x.slice(0, i).trim(), v = pct(x.slice(i + 1)); return v == null ? null : [code ? k.toUpperCase().slice(0, 2) : k, v]; }).filter(Boolean).slice(0, 5);
+  const pairsStr = (a, lower) => (a || []).map(([k, v]) => `${lower ? String(k).toLowerCase() : k}:${v}`).join(', ');
+  function openEd(id) {
+    edId = id; const t = T.find(x => x.id === id); edPhoto = t.photo || null;
+    const a = (t.audience && (t.audience.instagram || {})) || {}, x = a.followers || a.engaged || {};
+    const f = pid => { const p = t.platforms.find(q => q.id === pid); return p && p.followers != null ? fmt(p.followers).replace(/\s/g, '').replace(',', '.') : ''; };
+    $('ed-t').textContent = t.name || t.handle; $('ed-h').textContent = t.handle;
+    $('e-name').value = t.name || ''; $('e-ctry').value = t.country || ''; $('e-cat').value = ((t.categories && (t.categories.fr || t.categories.en)) || []).join(', ');
+    $('e-ig').value = f('instagram'); $('e-tt').value = f('tiktok'); $('e-tw').value = f('twitch'); $('e-eng').value = t.engagement ?? '';
+    $('e-cr').value = a.credibility ?? ''; $('e-fe').value = x.female ?? ''; $('e-ma').value = x.male ?? ''; $('e-ag').value = x.agePeak || '';
+    $('e-co').value = pairsStr(x.countries); $('e-la').value = pairsStr(x.languages, true); $('e-in').value = pairsStr(x.interests ? (x.interests.fr || x.interests.en) : []);
+    showAv(t); $('ed').showModal(); $('ed-drop').focus();
+  }
+  function showAv(t) { $('ed-av').innerHTML = edPhoto ? `<img src="${esc(edPhoto)}" alt="">` : esc(initials(t)); }
+  async function toThumb(blob) {
+    const bmp = await createImageBitmap(blob); const S = 112, k = Math.min(bmp.width, bmp.height);
+    const c = document.createElement('canvas'); c.width = c.height = S;
+    c.getContext('2d').drawImage(bmp, (bmp.width - k) / 2, (bmp.height - k) / 2, k, k, 0, 0, S, S);
+    let u = c.toDataURL('image/webp', .72); if (!u.startsWith('data:image/webp')) u = c.toDataURL('image/jpeg', .75); return u;
+  }
+  async function takeImage(file) { if (!file || !file.type.startsWith('image/')) return; edPhoto = await toThumb(file); showAv(T.find(x => x.id === edId)); $('ed-drop').textContent = 'Photo prête — pensez à enregistrer.'; }
+  $('ed-file').addEventListener('change', e => takeImage(e.target.files[0]));
+  $('ed-drop').addEventListener('paste', e => { const it = [...(e.clipboardData || {}).items || []].find(i => i.type.startsWith('image/')); if (it) { e.preventDefault(); takeImage(it.getAsFile()); } });
+  $('ed').addEventListener('paste', e => { if (e.target.closest('input')) return; const it = [...(e.clipboardData || {}).items || []].find(i => i.type.startsWith('image/')); if (it) { e.preventDefault(); takeImage(it.getAsFile()); } });
+  ['dragover', 'drop'].forEach(n => $('ed-drop').addEventListener(n, e => { e.preventDefault(); if (n === 'drop') takeImage(e.dataTransfer.files[0]); }));
+  $('ed-rm').addEventListener('click', () => { edPhoto = null; showAv(T.find(x => x.id === edId)); });
+  $('ed-cancel').addEventListener('click', () => $('ed').close());
+  $('ed-reset').addEventListener('click', () => { delete E[edId]; saveE(); rebuild(); render(); $('ed').close(); });
+  $('ed-save').addEventListener('click', () => {
+    const fe = pct($('e-fe').value), ma = pct($('e-ma').value), co = pairs($('e-co').value, true);
+    const e = { photo: edPhoto || null, name: $('e-name').value.trim(), country: $('e-ctry').value.trim().toUpperCase(),
+      pf: { instagram: num($('e-ig').value), tiktok: num($('e-tt').value), twitch: num($('e-tw').value) }, eng: pct($('e-eng').value) };
+    const cats = $('e-cat').value.split(',').map(s => s.trim()).filter(Boolean); if (cats.length) e.cats = cats;
+    if (fe != null || ma != null || co.length || $('e-ag').value.trim()) e.aud = { cr: pct($('e-cr').value), f: fe ?? (ma != null ? +(100 - ma).toFixed(1) : null), m: ma ?? (fe != null ? +(100 - fe).toFixed(1) : null), ag: $('e-ag').value.trim(), co, la: pairs($('e-la').value).map(([k, v]) => [k.toLowerCase(), v]), in: pairs($('e-in').value) };
+    E[edId] = e; saveE(); rebuild(); render(); $('ed').close();
+  });
+
+  /* ---------- export / import ---------- */
+  $('exp').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify({ v: 1, kind: 'aster-edits', date: new Date().toISOString(), edits: E })], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'aster-modifications-' + new Date().toISOString().slice(0, 10) + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  $('imp').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const d = JSON.parse(await f.text()); let n = 0;
+      if (d.edits) for (const [id, v] of Object.entries(d.edits)) { E[id] = Object.assign(E[id] || {}, v); n++; }
+      if (d.photos) { const byH = {}; RAW.forEach(t => { byH[handleKey(t)] = t.id; }); for (const [h, u] of Object.entries(d.photos)) { const id = byH[h.toLowerCase()]; if (id && u) { E[id] = Object.assign(E[id] || {}, { photo: u }); n++; } } }
+      saveE(); rebuild(); render(); alert(`${n} élément${n > 1 ? 's' : ''} importé${n > 1 ? 's' : ''}.`);
+    } catch (err) { alert('Fichier illisible.'); }
+    e.target.value = '';
+  });
+
+  /* ---------- génération du lien ---------- */
+  const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'proposition';
+  async function pack(obj) {
+    const bytes = new TextEncoder().encode(JSON.stringify(obj));
+    let out = bytes; const z = 'CompressionStream' in window;
+    if (z) out = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer());
+    let s = ''; for (let i = 0; i < out.length; i += 8192) s += String.fromCharCode.apply(null, out.subarray(i, i + 8192));
+    return (z ? 'z' : 'j') + btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  $('gen').addEventListener('click', async () => {
+    const name = $('p-name').value.trim();
+    if (!name) { $('p-name').focus(); $('p-name').placeholder = 'Nom de la marque requis'; return; }
+    if (!sel.size) { msg('Sélectionnez au moins un talent.'); return; }
+    const lang = $('p-lang').value, rates = $('p-rates').checked, photos = $('p-photos').checked;
+    try { localStorage.setItem('aster.contact', JSON.stringify({ who: $('p-who').value.trim(), mail: $('p-mail').value.trim() })); } catch (e) {}
+    const pick = T.filter(t => sel.has(t.id)).sort((a, b) => aud(b) - aud(a)).map(t => {
+      const o = { h: t.handle, n: t.name || '', i: t.instagram || '', c: t.country, v: t.verified ? 1 : 0, s: t.sectors, l: t.languages, e: t.engagement ?? null,
+        p: t.platforms.map(p => ({ id: p.id, f: p.followers ?? null, u: p.url || '' })),
+        k: (t.categories && (t.categories[lang] || t.categories.fr)) || [] };
+      if (photos && t.photo) o.ph = t.photo;
+      if (t.audience) { const a = {}; for (const [pf, v] of Object.entries(t.audience)) { if (!v || typeof v !== 'object') continue; const x = v.followers || v.engaged; if (!x) continue; a[pf] = { cr: v.credibility ?? null, f: x.female, m: x.male, ag: x.agePeak, co: x.countries, la: x.languages || null, in: x.interests ? (x.interests[lang] || x.interests.fr) : null }; } if (Object.keys(a).length) o.a = a; }
+      if (rates && t.private && t.private.tarifs) o.r = t.private.tarifs;
+      return o;
+    });
+    const payload = { n: name, l: lang, m: $('p-msg').value.trim(), w: $('p-who').value.trim(), em: $('p-mail').value.trim(), d: new Date().toISOString().slice(0, 10), t: pick };
+    const url = new URL('proposition.html', location.href); url.search = ''; url.hash = slug(name) + '~' + await pack(payload);
+    $('out').style.display = 'flex'; $('out-url').value = url.href; $('open').href = url.href;
+    const kb = Math.round(url.href.length / 1024);
+    $('out-info').textContent = kb > 60 ? `Lien long (${kb} Ko) à cause des photos : préférez l’envoyer par e-mail, ou décochez « Photos ».` : `Lien prêt (${kb} Ko).`;
+    try { const H = JSON.parse(localStorage.getItem('aster.props') || '[]'); H.unshift({ n: name, d: payload.d, c: pick.length, u: url.href.length < 400000 ? url.href : '' }); localStorage.setItem('aster.props', JSON.stringify(H.slice(0, 20))); } catch (e) {}
+    hist();
+  });
+  function msg(m) { $('out').style.display = 'flex'; $('out-url').value = m; $('open').removeAttribute('href'); $('out-info').textContent = ''; }
+  $('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('out-url').value); $('copy').textContent = 'Copié'; setTimeout(() => { $('copy').textContent = 'Copier'; }, 1600); } catch (e) { $('out-url').select(); } });
+  function hist() {
+    let H = []; try { H = JSON.parse(localStorage.getItem('aster.props') || '[]'); } catch (e) {}
+    $('hist').innerHTML = H.length ? H.map(h => `<li><b>${esc(h.n)}</b><span class="mono muted">${esc(h.d)} · ${h.c} talents</span>${h.u ? `<a class="ul" href="${esc(h.u)}" target="_blank" rel="noopener">Ouvrir</a>` : ''}</li>`).join('') : '<li class="muted">Aucune proposition pour l’instant.</li>';
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /fr/merci
+Disallow: /thank-you
+Disallow: /prive
+Disallow: /proposition
+Disallow: /data/prive.enc.json
+
+Sitemap: https://aster.netlify.app/sitemap.xml
