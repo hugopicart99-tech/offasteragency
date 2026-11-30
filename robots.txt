@@ -6,4 +6,4 @@ Disallow: /prive
 Disallow: /proposition
 Disallow: /data/prive.enc.json
 
-Sitemap: https://aster.netlify.app/sitemap.xml
+Sitemap: https://agencyaster.com/sitemap.xml
