@@ -143,7 +143,7 @@
       const fd = new FormData(f), dest = f.getAttribute('action') || 'thank-you.html';
       const nf = fetch(location.pathname, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fd).toString() }).catch(() => {});
       const mail = {}; fd.forEach((v, k) => { if (k !== 'bot-field' && k !== 'form-name' && v) mail[k] = v; });
-      mail._subject = 'Nouveau brief Aster — ' + (mail.company || mail.full_name || ''); mail._template = 'table'; mail._captcha = 'false'; if (mail.email) mail._replyto = mail.email;
+      mail._subject = (f.getAttribute('name') === 'athlete' ? 'Nouvelle candidature athlète Aster — ' : 'Nouveau brief Aster — ') + (mail.company || mail.full_name || ''); mail._template = 'table'; mail._captcha = 'false'; if (mail.email) mail._replyto = mail.email;
       const fs = fetch('https://formsubmit.co/ajax/contactasteragency@gmail.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(mail) }).catch(() => {});
       Promise.race([Promise.all([nf, fs]), new Promise(r => setTimeout(r, 6000))]).then(() => { location.href = dest; });
     });
@@ -166,7 +166,7 @@
   const grids = d.querySelectorAll('[data-roster]');
   if (!grids.length) return;
   const PF = { instagram: ['Instagram', 'IG'], tiktok: ['TikTok', 'TT'], youtube: ['YouTube', 'YT'], twitch: ['Twitch', 'TW'], kick: ['Kick', 'KK'], x: ['X', 'X'] };
-  const SEC = { fr: { ecommerce: 'E-commerce', hospitality: 'Hôtellerie', 'crypto-fintech': 'Crypto & fintech' }, en: { ecommerce: 'E-commerce', hospitality: 'Hospitality', 'crypto-fintech': 'Crypto & fintech' } }[lang];
+  const SEC = { fr: { ecommerce: 'E-commerce', hospitality: 'Hôtellerie', 'crypto-fintech': 'Crypto & fintech', sports: 'Sport' }, en: { ecommerce: 'E-commerce', hospitality: 'Hospitality', 'crypto-fintech': 'Crypto & fintech', sports: 'Sports' } }[lang];
   const L = {
     fr: { aud: 'Audience', eng: 'Engagement', sample: 'Exemple', fit: 'Secteurs', photo: 'Photo à ajouter', tbc: 'à compléter', ig: 'Voir sur Instagram', prof: 'Stats d’audience', close: 'Fermer', fol: 'Abonnés', eng2: 'Audience engagée', cred: 'Crédibilité de l’audience', women: 'Femmes', men: 'Hommes', age: 'Tranche d’âge principale', ctry: 'Pays', lng: 'Langues', intr: 'Centres d’intérêt', src: 'Source', count: n => `${n} profil${n > 1 ? 's' : ''}`, empty: 'Aucun profil ne correspond à ces critères.', err: 'Le réseau n’a pas pu être chargé.' },
     en: { aud: 'Audience', eng: 'Engagement', sample: 'Sample', fit: 'Sectors', photo: 'Photo to add', tbc: 'to be completed', ig: 'View on Instagram', prof: 'Audience stats', close: 'Close', fol: 'Followers', eng2: 'Engaged audience', cred: 'Audience credibility', women: 'Women', men: 'Men', age: 'Main age group', ctry: 'Countries', lng: 'Languages', intr: 'Interests', src: 'Source', count: n => `${n} profile${n > 1 ? 's' : ''}`, empty: 'No profile matches these filters.', err: 'The network could not be loaded.' }
