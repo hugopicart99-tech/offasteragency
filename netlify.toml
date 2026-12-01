@@ -34,3 +34,10 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
     Referrer-Policy = "no-referrer"
+
+# Domaine principal : on redirige l'adresse Netlify par défaut vers agencyaster.com (évite le contenu dupliqué)
+[[redirects]]
+  from = "https://offasteragency.netlify.app/*"
+  to = "https://agencyaster.com/:splat"
+  status = 301
+  force = true
