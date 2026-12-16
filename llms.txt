@@ -22,6 +22,7 @@ Key facts:
 - [Send a brief](https://agencyaster.com/contact): Describe your project in five minutes. Reply within 48 business hours.
 
 ## Journal (guides)
+- [How to budget an e-commerce influencer campaign](https://agencyaster.com/blog/ecommerce-influencer-campaign-budget): Goal, seven cost lines, flat fee vs commission, France’s €1,000 contract threshold, test then scale: how DTC brands build an influencer budget.
 - [Neobank and fintech influencer marketing in France: what the ACPR expects](https://agencyaster.com/blog/neobank-fintech-influencer-marketing-france): Accounts, payments, credit, savings: what France’s ACPR, AMF and 2023 influencer law expect from fintechs working with creators.
 - [Influencer marketing for tourism boards: a DMO playbook for the US and Canada](https://agencyaster.com/blog/tourism-board-influencer-marketing-dmo): How tourism boards build creator programs for US and Canadian travelers: goals, creator choice, partners, FTC and Ad Standards disclosure, usage rights.
 - [Beauty influencer marketing in France: the 2026 rules for brands](https://agencyaster.com/blog/beauty-influencer-marketing-rules-france): Disclosure, edited-image labels, cosmetic claims, aesthetic procedures, contracts: what beauty brands must check before a creator campaign in France.
@@ -36,6 +37,7 @@ Key facts:
 - [Influence crypto et fintech](https://agencyaster.com/fr/crypto-fintech): Inscriptions, téléchargements, premier dépôt et pédagogie : des campagnes d’influence crypto et fintech, dans un cadre réglementaire vérifié (MiCA).
 - [Partenariats sportifs](https://agencyaster.com/fr/sport): Partenariats entre marques et sportifs : programmes d’ambassadeurs, contenus sponsorisés et campagnes sur les réseaux, gérés de bout en bout au forfait.
 - [Envoyer un brief](https://agencyaster.com/fr/contact): Décrivez votre projet en cinq minutes. Réponse sous 48 heures ouvrées.
+- [Budget d’une campagne d’influence e-commerce : la méthode](https://agencyaster.com/fr/blog/budget-campagne-influence-e-commerce): Objectif, sept lignes de coûts, forfait ou commission, seuil de 1 000 € HT, test puis amplification : construire le budget influence d’une marque D2C.
 - [Néobanques et fintech : l’influence sous l’œil de l’ACPR](https://agencyaster.com/fr/blog/neobanque-fintech-influence-regles-acpr): Comptes, paiement, crédit, épargne : ce que l’ACPR, l’AMF et la loi de 2023 attendent des fintechs qui travaillent avec des influenceurs.
 - [Offices de tourisme : bâtir un programme d’influence pour l’Amérique du Nord](https://agencyaster.com/fr/blog/office-tourisme-programme-influence-amerique-nord): Objectifs, choix des créateurs, partenaires, règles FTC et Normes de la publicité, droits d’usage : séduire les voyageurs du Québec, du Canada et des États-Unis.
 - [Influence beauté et cosmétique : les règles à respecter en 2026](https://agencyaster.com/fr/blog/influence-cosmetique-regles-marques): Mentions, images retouchées, allégations, actes esthétiques, contrat : ce qu’une marque beauté doit vérifier avant une campagne d’influence en France.
