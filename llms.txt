@@ -22,6 +22,7 @@ Key facts:
 - [Send a brief](https://agencyaster.com/contact): Describe your project in five minutes. Reply within 48 business hours.
 
 ## Journal (guides)
+- [Hotel influencer marketing ROI: how to measure direct bookings](https://agencyaster.com/blog/hotel-influencer-marketing-roi-direct-bookings): Direct offer, tracked links, codes, booking engine, margin: how hotels can measure what an influencer campaign really brings in.
 - [Crypto influencer marketing in the US and Canada: the 2026 rules for brands](https://agencyaster.com/blog/crypto-influencer-marketing-us-canada): SEC–CFTC token taxonomy, anti-touting, FTC disclosure and Canada’s finfluencer notice 31-369: the 2026 guide to crypto creator campaigns.
 - [How to budget an e-commerce influencer campaign](https://agencyaster.com/blog/ecommerce-influencer-campaign-budget): Goal, seven cost lines, flat fee vs commission, France’s €1,000 contract threshold, test then scale: how DTC brands build an influencer budget.
 - [Neobank and fintech influencer marketing in France: what the ACPR expects](https://agencyaster.com/blog/neobank-fintech-influencer-marketing-france): Accounts, payments, credit, savings: what France’s ACPR, AMF and 2023 influencer law expect from fintechs working with creators.
@@ -38,6 +39,7 @@ Key facts:
 - [Influence crypto et fintech](https://agencyaster.com/fr/crypto-fintech): Inscriptions, téléchargements, premier dépôt et pédagogie : des campagnes d’influence crypto et fintech, dans un cadre réglementaire vérifié (MiCA).
 - [Partenariats sportifs](https://agencyaster.com/fr/sport): Partenariats entre marques et sportifs : programmes d’ambassadeurs, contenus sponsorisés et campagnes sur les réseaux, gérés de bout en bout au forfait.
 - [Envoyer un brief](https://agencyaster.com/fr/contact): Décrivez votre projet en cinq minutes. Réponse sous 48 heures ouvrées.
+- [Influence et réservations directes : mesurer la rentabilité pour un hôtel](https://agencyaster.com/fr/blog/influence-hotel-reservations-directes-rentabilite): Offre directe, liens, codes, moteur de réservation, calcul de marge : mesurer ce qu’une campagne d’influence rapporte vraiment à un hôtel.
 - [Influence crypto aux États-Unis et au Canada : les règles 2026 pour les marques](https://agencyaster.com/fr/blog/influence-crypto-etats-unis-canada): Classification SEC–CFTC, règles anti-touting, mentions FTC, avis 31-369 sur les finfluenceurs : le guide 2026 des campagnes crypto en Amérique du Nord.
 - [Budget d’une campagne d’influence e-commerce : la méthode](https://agencyaster.com/fr/blog/budget-campagne-influence-e-commerce): Objectif, sept lignes de coûts, forfait ou commission, seuil de 1 000 € HT, test puis amplification : construire le budget influence d’une marque D2C.
 - [Néobanques et fintech : l’influence sous l’œil de l’ACPR](https://agencyaster.com/fr/blog/neobanque-fintech-influence-regles-acpr): Comptes, paiement, crédit, épargne : ce que l’ACPR, l’AMF et la loi de 2023 attendent des fintechs qui travaillent avec des influenceurs.
