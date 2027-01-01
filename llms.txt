@@ -22,6 +22,7 @@ Key facts:
 - [Send a brief](https://agencyaster.com/contact): Describe your project in five minutes. Reply within 48 business hours.
 
 ## Journal (guides)
+- [Fintech influencer campaign KPIs: from install to funded account](https://agencyaster.com/blog/fintech-influencer-campaign-kpis-funded-accounts): Installs, KYC, first deposit, retention: how US and Canadian fintechs should track and read creator campaigns, creator by creator.
 - [Influencer marketing in Belgium and Switzerland](https://agencyaster.com/blog/influencer-marketing-belgium-switzerland): Languages, audiences, labels, Belgian SPF Economie and Swiss UCA rules: how e-commerce and DTC brands run creator campaigns in Belgium and Switzerland.
 - [Ski resort influencer marketing: a winter playbook](https://agencyaster.com/blog/ski-resort-mountain-hotel-influencer-marketing): School-holiday timing, creator fit, safety, weather clauses and disclosure rules: how ski resorts and mountain hotels run creator campaigns.
 - [Fintech influencer marketing in the US: what FINRA, the FDIC and the FTC expect](https://agencyaster.com/blog/fintech-influencer-marketing-us-rules): Investing apps, neobanks, referral offers: what FINRA, the FDIC and the FTC expect from US fintechs running creator and finfluencer campaigns.
@@ -43,6 +44,7 @@ Key facts:
 - [Influence crypto et fintech](https://agencyaster.com/fr/crypto-fintech): Inscriptions, téléchargements, premier dépôt et pédagogie : des campagnes d’influence crypto et fintech, dans un cadre réglementaire vérifié (MiCA).
 - [Partenariats sportifs](https://agencyaster.com/fr/sport): Partenariats entre marques et sportifs : programmes d’ambassadeurs, contenus sponsorisés et campagnes sur les réseaux, gérés de bout en bout au forfait.
 - [Envoyer un brief](https://agencyaster.com/fr/contact): Décrivez votre projet en cinq minutes. Réponse sous 48 heures ouvrées.
+- [KPI d’une campagne d’influence fintech : de l’installation au compte alimenté](https://agencyaster.com/fr/blog/kpi-campagne-influence-fintech-comptes-alimentes): Installations, KYC, premier dépôt, rétention : comment une fintech mesure une campagne d’influence aux États-Unis et au Canada, créateur par créateur.
 - [Influence e-commerce en Belgique et en Suisse](https://agencyaster.com/fr/blog/influence-e-commerce-belgique-suisse): Langues, audiences, mentions, règles du SPF Economie et de la LCD suisse : lancer une campagne d’influence e-commerce en Belgique et en Suisse romande.
 - [Influence pour stations de ski et hôtels de montagne](https://agencyaster.com/fr/blog/influence-station-ski-hotel-montagne): Calendrier scolaire FR/BE/CH, choix des créateurs, sécurité, météo, loi influenceurs : réussir une campagne d’influence en station de ski.
 - [Influence fintech aux États-Unis : ce qu’attendent la FINRA, la FDIC et la FTC](https://agencyaster.com/fr/blog/influence-fintech-etats-unis-regles): Applis d’investissement, néobanques, parrainage : ce qu’attendent la FINRA, la FDIC et la FTC d’une campagne d’influence fintech aux États-Unis.
